@@ -8,7 +8,7 @@ export function AppProvider({ children }) {
   const [authLoading, setAuthLoading] = useState(true);
   const [compareIds, setCompareIds] = useState(() => {
     try {
-      const saved = JSON.parse(localStorage.getItem('autolux_compare') || '[]');
+      const saved = JSON.parse(localStorage.getItem('mucardi_compare') || '[]');
       return Array.isArray(saved) ? saved.slice(0, 4) : [2, 8];
     } catch {
       return [2, 8];
@@ -23,7 +23,7 @@ export function AppProvider({ children }) {
   };
 
   useEffect(() => {
-    localStorage.setItem('autolux_compare', JSON.stringify(compareIds));
+    localStorage.setItem('mucardi_compare', JSON.stringify(compareIds));
   }, [compareIds]);
 
   useEffect(() => {
@@ -63,7 +63,7 @@ export function AppProvider({ children }) {
     });
     setAccessToken(res.accessToken);
     setUser(res.user);
-    showToast('Đăng ký tài khoản AutoLux thành công.');
+    showToast('Đăng ký tài khoản MUCARDI thành công.');
     return res.user;
   };
 

@@ -20,7 +20,7 @@ export default function Studio3DPage() {
   const seqDragRef = useRef({ active: false, startX: 0 });
 
   useEffect(() => {
-    document.title = 'Studio 3D & Xoay 360° — AutoLux Việt Nam';
+    document.title = 'Studio 3D & Xoay 360° — MUCARDI Việt Nam';
     apiFetch('/cars')
       .then((res) => setCars(res.data))
       .catch(() => {});
@@ -111,7 +111,7 @@ export default function Studio3DPage() {
       <div className="container">
         <div className="section-header" style={{ marginBottom: 24 }}>
           <div>
-            <p className="eyebrow">AutoLux Digital Showroom · WebGL 3D & Photo Turntable</p>
+            <p className="eyebrow">MUCARDI Digital Showroom · WebGL 3D & Photo Turntable</p>
             <h2>Phòng trưng bày 3D 360° trực tuyến</h2>
             <p className="lead">
               Xoay 360° mô hình 3D WebGL dựng theo tỷ lệ từng phân khúc (Sedan, SUV, MPV, Bán tải, Xe điện), đổi màu sơn metallic trực tiếp, hoặc nạp bộ 36–72 ảnh chụp thật của showroom.

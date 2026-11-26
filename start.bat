@@ -1,6 +1,6 @@
 @echo off
 setlocal
-title AutoLux Viet Nam - Khoi dong he thong
+title MUCARDI Viet Nam - Khoi dong he thong
 
 set "ROOT_DIR=%~dp0"
 set "BACKEND_DIR=%ROOT_DIR%backend"
@@ -8,7 +8,7 @@ set "FRONTEND_DIR=%ROOT_DIR%frontend"
 set "NPM_CACHE=D:\DevCache\npm"
 
 echo ============================================================
-echo   AUTOLUX VIET NAM - KHOI DONG HE THONG
+echo   MUCARDI VIET NAM - KHOI DONG HE THONG
 echo ============================================================
 echo.
 
@@ -30,7 +30,7 @@ popd
 
 :start_backend
 echo [2/3] Dang khoi dong Backend API - http://localhost:4000 ...
-start "AutoLux Backend API" /D "%BACKEND_DIR%" cmd /k npm run dev
+start "MUCARDI Backend API" /D "%BACKEND_DIR%" cmd /k npm run dev
 
 if not exist "%FRONTEND_DIR%\package.json" goto :backend_only
 
@@ -42,11 +42,11 @@ popd
 
 :start_frontend
 echo [3/3] Dang khoi dong Frontend React - http://localhost:5173 ...
-start "AutoLux Frontend React" /D "%FRONTEND_DIR%" cmd /k npm run dev
+start "MUCARDI Frontend React" /D "%FRONTEND_DIR%" cmd /k npm run dev
 timeout /t 4 /nobreak >nul
 start "" "http://localhost:5173"
 echo.
-echo [OK] He thong AutoLux da khoi dong day du:
+echo [OK] He thong MUCARDI da khoi dong day du:
 echo      - Website Frontend : http://localhost:5173
 echo      - Backend API      : http://localhost:4000/api/health
 echo      - Cong Quan tri    : http://localhost:5173/admin

@@ -42,7 +42,7 @@ export function createApp() {
   app.get('/api/health', (_req, res) => {
     res.json({
       status: 'ok',
-      service: 'AutoLux Việt Nam API',
+      service: 'MUCARDI Việt Nam API',
       dbMode: getDbMode(),
       timestamp: new Date().toISOString()
     });

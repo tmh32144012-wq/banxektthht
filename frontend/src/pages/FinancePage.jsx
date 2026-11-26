@@ -34,8 +34,8 @@ export default function FinancePage({ defaultTab = 'onroad' }) {
   useEffect(() => {
     document.title =
       tab === 'onroad'
-        ? 'Dự toán chi phí lăn bánh ô tô 2026 — AutoLux Việt Nam'
-        : 'Ước tính vay mua xe trả góp dư nợ giảm dần — AutoLux Việt Nam';
+        ? 'Dự toán chi phí lăn bánh ô tô 2026 — MUCARDI Việt Nam'
+        : 'Ước tính vay mua xe trả góp dư nợ giảm dần — MUCARDI Việt Nam';
   }, [tab]);
 
   useEffect(() => {
@@ -105,7 +105,7 @@ export default function FinancePage({ defaultTab = 'onroad' }) {
       <div className="container">
         <div className="section-header" style={{ marginBottom: 24 }}>
           <div>
-            <p className="eyebrow">Trung tâm tài chính AutoLux · Không cần đăng nhập</p>
+            <p className="eyebrow">Trung tâm tài chính MUCARDI · Không cần đăng nhập</p>
             <h2>{tab === 'onroad' ? 'Dự toán chi phí lăn bánh (FR05)' : 'Ước tính vay mua xe trả góp (FR06)'}</h2>
           </div>
 

@@ -6,7 +6,7 @@ const INTRO_SLIDES = [
   {
     num: '01',
     tag: 'Thương hiệu & Di sản',
-    title: 'Về AutoLux Việt Nam — Chuẩn mực minh bạch từ 2018',
+    title: 'Về MUCARDI Việt Nam — Chuẩn mực minh bạch từ 2018',
     desc: '4 Showroom chuẩn 5 sao tại Hà Nội, TP.HCM, Đà Nẵng và Cần Thơ, phân phối 5 hãng xe chính hãng cùng kho xe quản lý trực tiếp theo số khung VIN.',
     stats: [
       ['Showroom toàn quốc', '04 Chi nhánh'],
@@ -34,7 +34,7 @@ const INTRO_SLIDES = [
   {
     num: '03',
     tag: 'Dịch vụ & Hậu mãi',
-    title: 'Quy trình sở hữu 5 bước & AutoLux Certified 176 điểm',
+    title: 'Quy trình sở hữu 5 bước & MUCARDI Certified 176 điểm',
     desc: 'Đồng hành trọn vòng đời xe từ lái thử tận nhà, bảo dưỡng chính hãng, cứu hộ 24/7 đến chương trình Thu cũ đổi mới thẩm định 6 góc ảnh trong 60 phút.',
     stats: [
       ['Bảo hành Certified', '12 Tháng'],
@@ -88,7 +88,7 @@ export default function ShowcaseCarousel() {
       <div className="container">
         <div className="section-header" style={{ marginBottom: 24 }}>
           <div>
-            <p className="eyebrow">Khám phá hệ sinh thái AutoLux Việt Nam</p>
+            <p className="eyebrow">Khám phá hệ sinh thái MUCARDI Việt Nam</p>
             <h2>4 Giá trị cốt lõi — Trình diễn tự động</h2>
           </div>
 

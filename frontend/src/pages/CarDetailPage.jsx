@@ -20,7 +20,7 @@ export default function CarDetailPage() {
       .then((res) => {
         setCar(res.data);
         setSelectedColor(res.data.MauSac?.[0] || null);
-        document.title = `${res.data.TenHang} ${res.data.TenPhienBan} ${res.data.NamSX} — Giá lăn bánh & Thông số | AutoLux`;
+        document.title = `${res.data.TenHang} ${res.data.TenPhienBan} ${res.data.NamSX} — Giá lăn bánh & Thông số | MUCARDI`;
       })
       .catch(() => setCar(null))
       .finally(() => setLoading(false));

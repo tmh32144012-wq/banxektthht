@@ -60,7 +60,7 @@ function enrichVariantMemory(v) {
   };
 }
 
-export function buildCarJsonLd(car, baseUrl = 'https://autolux.vn') {
+export function buildCarJsonLd(car, baseUrl = 'https://mucardi.vn') {
   return {
     '@context': 'https://schema.org',
     '@type': 'Car',
@@ -83,7 +83,7 @@ export function buildCarJsonLd(car, baseUrl = 'https://autolux.vn') {
         car.TonKhoSanSang > 0
           ? 'https://schema.org/InStock'
           : 'https://schema.org/PreOrder',
-      seller: { '@type': 'AutoDealer', name: 'AutoLux Việt Nam' }
+      seller: { '@type': 'AutoDealer', name: 'MUCARDI Việt Nam' }
     }
   };
 }
@@ -686,7 +686,7 @@ export async function checkTestDriveConflict({ maShowroom, maPhienBan, ngayGioHe
 }
 
 export async function createTestDriveBooking(payload) {
-  const maHenQR = `AL-TD-${new Date().toISOString().slice(0, 10).replace(/-/g, '')}-${String(Math.floor(100 + Math.random() * 900))}`;
+  const maHenQR = `MC-TD-${new Date().toISOString().slice(0, 10).replace(/-/g, '')}-${String(Math.floor(100 + Math.random() * 900))}`;
 
   if (getDbMode() === 'mssql') {
     const res = await getPool()
@@ -1054,8 +1054,8 @@ export async function confirmCarDepositIPN({ maGiaoDich, signature }) {
     await enqueueNotification({
       kenh: 'ZALO_ZNS',
       nguoiNhan: customer?.SoDienThoai || '',
-      tieuDe: 'Xác nhận đặt cọc AutoLux',
-      noiDung: `AutoLux xác nhận đơn cọc #${order.MaDonCoc} (VIN ${inv?.SoKhungVIN || ''}). Xe được giữ chỗ 48 giờ.`
+      tieuDe: 'Xác nhận đặt cọc MUCARDI',
+      noiDung: `MUCARDI xác nhận đơn cọc #${order.MaDonCoc} (VIN ${inv?.SoKhungVIN || ''}). Xe được giữ chỗ 48 giờ.`
     });
 
     return {

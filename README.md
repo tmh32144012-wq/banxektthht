@@ -1,4 +1,4 @@
-# AutoLux Việt Nam — Website Bán xe Ô tô & Quản lý Showroom
+# MUCARDI Việt Nam — Website Bán xe Ô tô & Quản lý Showroom
 
 Hệ thống thương mại điện tử ngành ô tô & quản trị showroom hoàn chỉnh theo chuẩn **Editorial Luxury** sử dụng **React.js (Vite) + Node.js/Express + Microsoft SQL Server**.
 
@@ -25,15 +25,15 @@ Hệ thống sẽ mở 2 cửa sổ terminal cho Backend (`http://localhost:4000
    npm run seed:passwords
    ```
 
-## 3. Tài khoản Demo phân quyền RBAC (Mật khẩu chung: `AutoLux@2026`)
+## 3. Tài khoản Demo phân quyền RBAC (Mật khẩu chung: `MUCARDI@2026`)
 | Vai trò | Tài khoản đăng nhập | Quyền hạn chính |
 | :--- | :--- | :--- |
 | **Guest** | *(Không cần đăng nhập)* | Xem xe, so sánh 2–4 xe, dự toán lăn bánh & trả góp, đặt lái thử, gửi Thu cũ đổi mới, báo giá nhanh |
 | **Customer** | `0988111222` | Toàn bộ quyền Guest + lưu xe yêu thích, xem lịch sử lái thử, đơn cọc & hồ sơ Trade-in |
-| **Sales** | `sales.hn@autolux.vn` | Chăm sóc Lead khu vực, theo dõi lịch lái thử & đơn cọc, chuyển ký HĐMB |
-| **Coordinator** | `coord.hn@autolux.vn` | Duyệt lịch lái thử dạng Calendar (chống trùng 90p), gán xe VIN & Sales, xem GPLX bảo mật, thẩm định xe cũ |
-| **Accountant** | `ketoan.hn@autolux.vn` | Xem báo cáo thu chi, duyệt xác nhận tiền cọc vào TK công ty, hoàn cọc / nhả VIN |
-| **Admin** | `admin@autolux.vn` | Toàn quyền CRUD bảng giá, nhập kho VIN, phân bổ Lead, cấu hình `FeeConfig`, xem `AuditLog` & `NotificationOutbox` |
+| **Sales** | `sales.hn@mucardi.vn` | Chăm sóc Lead khu vực, theo dõi lịch lái thử & đơn cọc, chuyển ký HĐMB |
+| **Coordinator** | `coord.hn@mucardi.vn` | Duyệt lịch lái thử dạng Calendar (chống trùng 90p), gán xe VIN & Sales, xem GPLX bảo mật, thẩm định xe cũ |
+| **Accountant** | `ketoan.hn@mucardi.vn` | Xem báo cáo thu chi, duyệt xác nhận tiền cọc vào TK công ty, hoàn cọc / nhả VIN |
+| **Admin** | `admin@mucardi.vn` | Toàn quyền CRUD bảng giá, nhập kho VIN, phân bổ Lead, cấu hình `FeeConfig`, xem `AuditLog` & `NotificationOutbox` |
 
 ## 4. Kiểm thử tự động
 ```powershell

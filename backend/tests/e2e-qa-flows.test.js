@@ -15,7 +15,7 @@ const VALID_PNG = Buffer.from(
 );
 const FAKE_IMAGE = Buffer.from('not-really-an-image-just-plain-text-payload', 'utf8');
 
-async function login(identifier, password = 'AutoLux@2026') {
+async function login(identifier, password = 'MUCARDI@2026') {
   const res = await request(app).post('/api/auth/login').send({ identifier, password });
   return res;
 }
@@ -123,8 +123,8 @@ describe('QA E2E — Toàn bộ luồng nghiệp vụ & Edge Cases', () => {
 
     const ownerLogin = await login('0988111222');
     const otherCustomer = await login('0988222333');
-    const coordLogin = await login('coord.hn@autolux.vn');
-    const salesLogin = await login('sales.hn@autolux.vn');
+    const coordLogin = await login('coord.hn@mucardi.vn');
+    const salesLogin = await login('sales.hn@mucardi.vn');
 
     // Owner xem được (200)
     const ownerView = await request(app)
@@ -208,7 +208,7 @@ describe('QA E2E — Toàn bộ luồng nghiệp vụ & Edge Cases', () => {
   });
 
   it('Flow 4: Admin kiểm tra validation Bảng giá (GiaKM >= GiaNiemYet), Nhập kho VIN & Cập nhật FeeConfig ảnh hưởng trực tiếp On-road', async () => {
-    const admin = await login('admin@autolux.vn');
+    const admin = await login('admin@mucardi.vn');
     const token = admin.body.accessToken;
 
     // 1. Thử cập nhật GiaKM >= GiaNiemYet hoặc giá âm -> phải bị chặn 400!
@@ -248,7 +248,7 @@ describe('QA E2E — Toàn bộ luồng nghiệp vụ & Edge Cases', () => {
   });
 
   it('Flow 5: Hoàn cọc / Hủy đơn cọc phải tự động nhả số khung VIN về Sẵn sàng tại showroom', async () => {
-    const acc = await login('ketoan.hn@autolux.vn');
+    const acc = await login('ketoan.hn@mucardi.vn');
 
     // Đơn cọc #1 đang khóa MaXeKho=4 (VIN MR0B22HK4T0100004 - Đã giữ chỗ trong 48h)
     const cancelRes = await request(app)

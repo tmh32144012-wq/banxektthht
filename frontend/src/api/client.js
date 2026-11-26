@@ -1,11 +1,11 @@
 const API_BASE = '/api';
 
-let accessTokenMemory = localStorage.getItem('autolux_token') || null;
+let accessTokenMemory = localStorage.getItem('mucardi_token') || null;
 
 export function setAccessToken(token) {
   accessTokenMemory = token;
-  if (token) localStorage.setItem('autolux_token', token);
-  else localStorage.removeItem('autolux_token');
+  if (token) localStorage.setItem('mucardi_token', token);
+  else localStorage.removeItem('mucardi_token');
 }
 
 export function getAccessToken() {

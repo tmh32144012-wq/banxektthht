@@ -66,7 +66,7 @@ function LayoutRoutes() {
                   <div className="panel" style={{ maxWidth: 520, margin: '0 auto', padding: 40 }}>
                     <p className="eyebrow">404 · Không tìm thấy trang</p>
                     <h2 style={{ margin: '0 0 12px', color: 'var(--navy)' }}>Đường dẫn không tồn tại</h2>
-                    <Link to="/" className="btn btn--cta">Quay về Trang chủ AutoLux</Link>
+                    <Link to="/" className="btn btn--cta">Quay về Trang chủ MUCARDI</Link>
                   </div>
                 </div>
               }

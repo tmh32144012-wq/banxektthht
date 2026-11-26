@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { CalendarCheck, MessageCircle, Phone } from 'lucide-react';
-import AutoLuxLogo from './AutoLuxLogo';
+import MUCARDILogo from './MUCARDILogo';
 
 export default function Footer() {
   return (
@@ -11,13 +11,13 @@ export default function Footer() {
           <div className="footer-grid">
             <div>
               <div style={{ marginBottom: 14 }}>
-                <AutoLuxLogo variant="light" />
+                <MUCARDILogo variant="light" />
               </div>
               <p style={{ fontSize: 13.5, lineHeight: 1.65, color: '#9FB0C3', maxWidth: 360 }}>
                 Hệ thống Showroom phân phối ô tô mới chính hãng (Toyota, Hyundai, Mazda, VinFast, Mercedes-Benz), xe đã qua sử dụng bảo hành và dịch vụ tài chính minh bạch toàn quốc.
               </p>
               <p className="tabular" style={{ fontSize: 13.5, color: '#FFFFFF', fontWeight: 600 }}>
-                Hotline kinh doanh 24/7: 1900 8868 · contact@autolux.vn
+                Hotline kinh doanh 24/7: 1900 8868 · contact@mucardi.vn
               </p>
             </div>
 
@@ -33,9 +33,9 @@ export default function Footer() {
 
             <div>
               <h4>Khám phá & Dịch vụ</h4>
-              <Link to="/gioi-thieu">Về AutoLux Việt Nam</Link>
+              <Link to="/gioi-thieu">Về MUCARDI Việt Nam</Link>
               <Link to="/cong-nghe">Công nghệ & An toàn ADAS</Link>
-              <Link to="/dich-vu">Dịch vụ & AutoLux Certified</Link>
+              <Link to="/dich-vu">Dịch vụ & MUCARDI Certified</Link>
               <Link to="/uu-dai">Ưu đãi tháng này</Link>
               <Link to="/studio-3d">Studio 3D 360°</Link>
               <Link to="/du-toan-lan-banh">Dự toán lăn bánh & Trả góp</Link>
@@ -55,7 +55,7 @@ export default function Footer() {
           </div>
 
           <div className="footer-bottom">
-            <span>© 2026 Hệ thống Showroom Ô tô AutoLux Việt Nam. Tuân thủ Nghị định 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân.</span>
+            <span>© 2026 Hệ thống Showroom Ô tô MUCARDI Việt Nam. Tuân thủ Nghị định 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân.</span>
             <span>Giá bán & biểu phí tham khảo theo Thông tư 60/2023/TT-BTC và Nghị định 67/2023/NĐ-CP.</span>
           </div>
         </div>

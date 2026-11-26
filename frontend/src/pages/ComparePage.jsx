@@ -26,7 +26,7 @@ export default function ComparePage() {
   })();
 
   useEffect(() => {
-    document.title = 'So sánh xe ô tô đối đầu (2–4 phiên bản) — AutoLux Việt Nam';
+    document.title = 'So sánh xe ô tô đối đầu (2–4 phiên bản) — MUCARDI Việt Nam';
     apiFetch('/cars').then((res) => setAllCars(res.data)).catch(() => {});
   }, []);
 

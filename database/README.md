@@ -1,4 +1,4 @@
-# AutoLux Việt Nam — SQL Server Database (Production-Grade 3NF)
+# MUCARDI Việt Nam — SQL Server Database (Production-Grade 3NF)
 
 ## Kiến trúc 18 bảng (12 bảng cốt lõi ERD + 6 bảng vận hành thực tế)
 - **12 bảng cốt lõi (3NF):** `Brand`, `Showroom`, `CarModel`, `CarVariant` (kèm SEO `Slug`), `CarSpecification`, `CarColor_Media`, `CarInventory` (hỗ trợ cả xe mới & xe đã qua sử dụng bảo hành theo VIN), `Staff_User`, `Customer` (kèm consent NĐ 13/2023/NĐ-CP), `TestDriveBooking`, `CarDepositOrder` (kèm `IdempotencyKey` & IPN), `TradeInRequest`.

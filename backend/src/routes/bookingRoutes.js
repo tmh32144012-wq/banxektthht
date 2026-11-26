@@ -110,8 +110,8 @@ router.post(
       await enqueueNotification({
         kenh: 'SMS',
         nguoiNhan: data.soDienThoai,
-        tieuDe: 'Xác nhận lịch hẹn lái thử AutoLux',
-        noiDung: `Mã hẹn ${booking.MaHenQR}. AutoLux đã tiếp nhận lịch lái thử (${data.hinhThuc}) vào ${data.ngayGioHen}.`
+        tieuDe: 'Xác nhận lịch hẹn lái thử MUCARDI',
+        noiDung: `Mã hẹn ${booking.MaHenQR}. MUCARDI đã tiếp nhận lịch lái thử (${data.hinhThuc}) vào ${data.ngayGioHen}.`
       });
 
       return res.status(201).json({
@@ -283,7 +283,7 @@ router.post(
 
       if (!noAccident || !noFlood) {
         return res.status(400).json({
-          error: 'AutoLux chỉ tiếp nhận xe cam kết không đâm đụng khung gầm và không ngập nước thủy kích.'
+          error: 'MUCARDI chỉ tiếp nhận xe cam kết không đâm đụng khung gầm và không ngập nước thủy kích.'
         });
       }
 
@@ -329,7 +329,7 @@ router.post(
         kenh: 'SMS',
         nguoiNhan: data.soDienThoai,
         tieuDe: 'Tiếp nhận hồ sơ Thu cũ đổi mới',
-        noiDung: `AutoLux đã nhận hồ sơ xe ${data.hangXeCu} ${data.dongXeCu} (${data.bienSo}). Chuyên viên thẩm định sẽ báo giá sơ bộ trong 60 phút.`
+        noiDung: `MUCARDI đã nhận hồ sơ xe ${data.hangXeCu} ${data.dongXeCu} (${data.bienSo}). Chuyên viên thẩm định sẽ báo giá sơ bộ trong 60 phút.`
       });
 
       return res.status(201).json({
@@ -388,7 +388,7 @@ router.post('/leads', guestFormLimiter, async (req, res, next) => {
     });
 
     return res.status(201).json({
-      message: 'AutoLux đã tiếp nhận yêu cầu và phân bổ chuyên viên tư vấn khu vực của bạn.',
+      message: 'MUCARDI đã tiếp nhận yêu cầu và phân bổ chuyên viên tư vấn khu vực của bạn.',
       data: lead
     });
   } catch (err) {

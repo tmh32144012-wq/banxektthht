@@ -3,7 +3,7 @@ import React from 'react';
 /**
  * Tạo ma trận QR vector chuẩn hóa từ chuỗi mã hẹn / mã giao dịch
  */
-export default function QrCodeSvg({ value = 'AL-TD-2026', size = 148 }) {
+export default function QrCodeSvg({ value = 'MC-TD-2026', size = 148 }) {
   const n = 21;
   let hash = 2166136261;
   for (let i = 0; i < value.length; i += 1) {

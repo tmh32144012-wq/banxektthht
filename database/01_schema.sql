@@ -1,5 +1,5 @@
 /* ============================================================================
-   AUTOLUX VIỆT NAM — CƠ SỞ DỮ LIỆU SQL SERVER (PRODUCTION-GRADE 3NF)
+   MUCARDI VIỆT NAM — CƠ SỞ DỮ LIỆU SQL SERVER (PRODUCTION-GRADE 3NF)
    Tệp: 01_schema.sql
    Tương thích: Microsoft SQL Server 2017 / 2019 / 2022
    Cấu trúc:
@@ -14,13 +14,13 @@
 SET NOCOUNT ON;
 GO
 
-IF NOT EXISTS (SELECT name FROM sys.databases WHERE name = N'AutoLuxDB')
+IF NOT EXISTS (SELECT name FROM sys.databases WHERE name = N'MucardiDB')
 BEGIN
-    CREATE DATABASE AutoLuxDB;
+    CREATE DATABASE MucardiDB;
 END
 GO
 
-USE AutoLuxDB;
+USE MucardiDB;
 GO
 
 /* ----------------------------------------------------------------------------
@@ -693,8 +693,8 @@ BEGIN
                 CAST(@MaDonCoc AS VARCHAR(60)), N'{"VIN":"' + ISNULL(@SoKhungVIN,'') + N'","holdHours":48}');
 
         INSERT INTO dbo.NotificationOutbox (Kenh, NguoiNhan, TieuDe, NoiDung)
-        VALUES ('ZALO_ZNS', @SoDienThoai, N'Xác nhận đặt cọc AutoLux',
-                N'AutoLux xác nhận đơn cọc #' + CAST(@MaDonCoc AS NVARCHAR(20)) + N' (VIN ' + ISNULL(@SoKhungVIN, N'') + N'). Xe được giữ chỗ 48 giờ.');
+        VALUES ('ZALO_ZNS', @SoDienThoai, N'Xác nhận đặt cọc MUCARDI',
+                N'MUCARDI xác nhận đơn cọc #' + CAST(@MaDonCoc AS NVARCHAR(20)) + N' (VIN ' + ISNULL(@SoKhungVIN, N'') + N'). Xe được giữ chỗ 48 giờ.');
 
         COMMIT TRANSACTION;
 
@@ -769,5 +769,5 @@ BEGIN
 END;
 GO
 
-PRINT N'Khởi tạo thành công 12 bảng cốt lõi + 6 bảng vận hành Production và 5 Stored Procedures cho AutoLuxDB!';
+PRINT N'Khởi tạo thành công 12 bảng cốt lõi + 6 bảng vận hành Production và 5 Stored Procedures cho MucardiDB!';
 GO

@@ -10,7 +10,7 @@ router.get('/robots.txt', (_req, res) => {
       'Allow: /',
       'Disallow: /admin',
       'Disallow: /api/files/license/',
-      'Sitemap: https://autolux.vn/sitemap.xml'
+      'Sitemap: https://mucardi.vn/sitemap.xml'
     ].join('\n')
   );
 });
@@ -18,7 +18,7 @@ router.get('/robots.txt', (_req, res) => {
 router.get('/sitemap.xml', async (_req, res, next) => {
   try {
     const [cars, news] = await Promise.all([getCars(), getNewsArticles()]);
-    const base = 'https://autolux.vn';
+    const base = 'https://mucardi.vn';
     const staticPages = ['', '/xe', '/du-toan-lan-banh', '/tra-gop', '/so-sanh', '/lai-thu', '/thu-cu-doi-moi', '/showroom'];
 
     const urls = [

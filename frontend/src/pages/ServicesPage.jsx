@@ -44,7 +44,7 @@ export default function ServicesPage() {
   const [pkgRef, pkgVisible] = useInView();
 
   useEffect(() => {
-    document.title = 'Dịch vụ Hậu mãi, Bảo hành & AutoLux Certified — AutoLux Việt Nam';
+    document.title = 'Dịch vụ Hậu mãi, Bảo hành & MUCARDI Certified — MUCARDI Việt Nam';
   }, []);
 
   return (
@@ -54,7 +54,7 @@ export default function ServicesPage() {
         <img
           className="hero__img hero-kenburns"
           src="https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&w=1800&q=85"
-          alt="Dịch vụ hậu mãi AutoLux"
+          alt="Dịch vụ hậu mãi MUCARDI"
         />
         <div className="hero__scrim" />
         <div className="container hero__content" style={{ gridTemplateColumns: '1.4fr 0.6fr' }}>
@@ -62,7 +62,7 @@ export default function ServicesPage() {
             <p className="eyebrow eyebrow--light">Trang giới thiệu 03 / 04 · Dịch vụ & Hậu mãi</p>
             <h1>Đồng hành trọn vòng đời chiếc xe của bạn</h1>
             <p className="hero__desc">
-              Từ quy trình bàn giao 5 bước chuẩn hóa, bảo hành chính hãng đến chương trình kiểm định 176 hạng mục AutoLux Certified và Thu cũ đổi mới định giá trong 60 phút.
+              Từ quy trình bàn giao 5 bước chuẩn hóa, bảo hành chính hãng đến chương trình kiểm định 176 hạng mục MUCARDI Certified và Thu cũ đổi mới định giá trong 60 phút.
             </p>
             <div className="hero__actions">
               <Link to="/thu-cu-doi-moi" className="btn btn--cta btn--lg">
@@ -92,7 +92,7 @@ export default function ServicesPage() {
           <div className="section-header">
             <div>
               <p className="eyebrow">Quy trình khép kín chuẩn Showroom</p>
-              <h2>5 bước sở hữu xe tại AutoLux Việt Nam</h2>
+              <h2>5 bước sở hữu xe tại MUCARDI Việt Nam</h2>
             </div>
             <Link to="/uu-dai" className="btn btn--navy">
               Tiếp theo: Ưu đãi tháng này <ArrowRight size={15} />
@@ -153,12 +153,12 @@ export default function ServicesPage() {
         <div className="container">
           <div className="grid-2" style={{ alignItems: 'center', gap: 40 }}>
             <div>
-              <p className="eyebrow">AutoLux Certified Pre-Owned</p>
+              <p className="eyebrow">MUCARDI Certified Pre-Owned</p>
               <h2 style={{ margin: '0 0 12px', fontSize: 32, color: 'var(--navy)' }}>
                 Tiêu chuẩn vàng 176 hạng mục kiểm định kỹ thuật
               </h2>
               <p style={{ color: 'var(--muted)', marginBottom: 22 }}>
-                Mọi chiếc xe đã qua sử dụng trưng bày tại AutoLux đều vượt qua 176 điểm kiểm tra bằng thiết bị chẩn đoán chuyên hãng và đi kèm cam kết hoàn tiền 100% nếu sai lịch sử.
+                Mọi chiếc xe đã qua sử dụng trưng bày tại MUCARDI đều vượt qua 176 điểm kiểm tra bằng thiết bị chẩn đoán chuyên hãng và đi kèm cam kết hoàn tiền 100% nếu sai lịch sử.
               </p>
               <div style={{ display: 'grid', gap: 16 }}>
                 {INSPECTION_METRICS.map((m) => (
@@ -204,14 +204,14 @@ export default function ServicesPage() {
           <div className="grid-3">
             {[
               {
-                name: 'AutoLux Standard Care',
+                name: 'MUCARDI Standard Care',
                 price: 'Kèm theo xe mới',
                 items: ['Bảo hành chính hãng 3 – 10 năm theo hãng', 'Kiểm tra tổng quát miễn phí mốc 1.000 km', 'Hỗ trợ đăng ký, đăng kiểm trọn gói'],
                 cta: 'Đặt lịch lái thử',
                 to: '/lai-thu'
               },
               {
-                name: 'AutoLux Care+ 3 Năm',
+                name: 'MUCARDI Care+ 3 Năm',
                 price: '18.500.000 VNĐ',
                 featured: true,
                 items: ['Miễn phí công bảo dưỡng & thay dầu 6 kỳ', 'Cứu hộ miễn phí toàn quốc 24/7', 'Ưu tiên khoang dịch vụ nhanh trong 45 phút'],
@@ -221,7 +221,7 @@ export default function ServicesPage() {
               {
                 name: 'Gói Bảo hiểm Vật chất 1.3%',
                 price: 'Từ 1.3% / năm',
-                items: ['Sửa chữa chính hãng tại 4 Showroom AutoLux', 'Bồi thường thủy kích & mất cắp bộ phận', 'Giám định nhanh trong 2 giờ qua hotline'],
+                items: ['Sửa chữa chính hãng tại 4 Showroom MUCARDI', 'Bồi thường thủy kích & mất cắp bộ phận', 'Giám định nhanh trong 2 giờ qua hotline'],
                 cta: 'Tính kèm giá lăn bánh',
                 to: '/du-toan-lan-banh'
               }

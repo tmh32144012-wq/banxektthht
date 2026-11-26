@@ -9,7 +9,7 @@ export default function ShowroomsPage() {
   const [locating, setLocating] = useState(false);
 
   useEffect(() => {
-    document.title = 'Hệ thống Showroom AutoLux toàn quốc';
+    document.title = 'Hệ thống Showroom MUCARDI toàn quốc';
     apiFetch('/showrooms').then((res) => {
       setShowrooms(res.data);
       setSelected(res.data[0] || null);
@@ -40,7 +40,7 @@ export default function ShowroomsPage() {
         <div className="section-header">
           <div>
             <p className="eyebrow">Mạng lưới chi nhánh chính hãng · FR11</p>
-            <h2>Showroom AutoLux Việt Nam</h2>
+            <h2>Showroom MUCARDI Việt Nam</h2>
           </div>
           <button type="button" className="btn btn--navy" onClick={locateNearest} disabled={locating}>
             <Compass size={16} /> {locating ? 'Đang định vị...' : 'Định vị Showroom gần tôi nhất'}

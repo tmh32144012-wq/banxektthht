@@ -73,7 +73,7 @@ export default function DepositPage() {
   }, [step, softHold?.data?.HanGiuCho]);
 
   useEffect(() => {
-    document.title = 'Đặt cọc giữ xe trực tuyến (Khóa VIN 48h) — AutoLux Việt Nam';
+    document.title = 'Đặt cọc giữ xe trực tuyến (Khóa VIN 48h) — MUCARDI Việt Nam';
     Promise.all([apiFetch('/cars'), apiFetch('/showrooms')])
       .then(([cRes, sRes]) => {
         setCars(cRes.data);

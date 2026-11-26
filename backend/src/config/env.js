@@ -10,7 +10,7 @@ export const env = {
   db: {
     server: process.env.DB_SERVER || 'localhost',
     port: Number(process.env.DB_PORT || 1433),
-    database: process.env.DB_NAME || 'AutoLuxDB',
+    database: process.env.DB_NAME || 'MucardiDB',
     user: process.env.DB_USER || 'sa',
     password: process.env.DB_PASSWORD || '',
     options: {
@@ -21,10 +21,10 @@ export const env = {
     }
   },
   jwt: {
-    accessSecret: process.env.JWT_ACCESS_SECRET || 'autolux-dev-access-secret-2026',
-    refreshSecret: process.env.JWT_REFRESH_SECRET || 'autolux-dev-refresh-secret-2026',
+    accessSecret: process.env.JWT_ACCESS_SECRET || 'mucardi-dev-access-secret-2026',
+    refreshSecret: process.env.JWT_REFRESH_SECRET || 'mucardi-dev-refresh-secret-2026',
     accessExpires: process.env.JWT_ACCESS_EXPIRES || '15m',
     refreshExpires: process.env.JWT_REFRESH_EXPIRES || '7d'
   },
-  paymentIpnSecret: process.env.PAYMENT_IPN_SECRET || 'autolux-ipn-hmac-secret-2026'
+  paymentIpnSecret: process.env.PAYMENT_IPN_SECRET || 'mucardi-ipn-hmac-secret-2026'
 };

@@ -125,7 +125,7 @@ export default function AdminPage() {
   };
 
   useEffect(() => {
-    document.title = 'Cổng Quản trị Showroom (RBAC) — AutoLux Việt Nam';
+    document.title = 'Cổng Quản trị Showroom (RBAC) — MUCARDI Việt Nam';
     if (isStaff) {
       if (!allowedTabs.includes(activeTab)) setActiveTab(allowedTabs[0] || 'dashboard');
       loadData();
@@ -320,7 +320,7 @@ export default function AdminPage() {
       <aside className="admin-sidebar">
         <div style={{ padding: '0 8px 16px', borderBottom: '1px solid rgba(255,255,255,0.14)', marginBottom: 8 }}>
           <div style={{ fontSize: 11, color: '#9FB1C5', textTransform: 'uppercase', letterSpacing: '0.1em' }}>
-            AutoLux RBAC Portal
+            MUCARDI RBAC Portal
           </div>
           <strong style={{ display: 'block', fontSize: 15, color: '#FFFFFF', marginTop: 4 }}>{user.name}</strong>
           <span className="badge badge--promo" style={{ marginTop: 6 }}>{user.role}</span>
@@ -364,7 +364,7 @@ export default function AdminPage() {
           <div style={{ display: 'grid', gap: 24 }}>
             <div>
               <p className="eyebrow">Báo cáo điều hành thời gian thực · FR15</p>
-              <h2 style={{ margin: 0, fontSize: 28, color: 'var(--navy)' }}>Tổng quan hoạt động Showroom AutoLux</h2>
+              <h2 style={{ margin: 0, fontSize: 28, color: 'var(--navy)' }}>Tổng quan hoạt động Showroom MUCARDI</h2>
             </div>
 
             <div className="grid-3" style={{ gap: 16 }}>

@@ -1,7 +1,7 @@
 {
-  "name": "autolux-backend",
+  "name": "mucardi-backend",
   "version": "1.0.0",
-  "description": "AutoLux Việt Nam — Automotive E-Commerce & Showroom Management REST API",
+  "description": "MUCARDI Việt Nam — Automotive E-Commerce & Showroom Management REST API",
   "type": "module",
   "main": "src/server.js",
   "scripts": {

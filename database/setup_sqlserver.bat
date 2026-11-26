@@ -1,12 +1,12 @@
 @echo off
 setlocal
-title AutoLux Viet Nam - Khoi tao SQL Server AutoLuxDB
+title MUCARDI Viet Nam - Khoi tao SQL Server MucardiDB
 
 set "DB_DIR=%~dp0"
 set "SQL_SERVER=localhost"
 
 echo ============================================================
-echo   AUTOLUX VIET NAM - KHOI TAO CSDL SQL SERVER (AutoLuxDB)
+echo   MUCARDI VIET NAM - KHOI TAO CSDL SQL SERVER (MucardiDB)
 echo ============================================================
 echo.
 
@@ -22,7 +22,7 @@ sqlcmd -S %SQL_SERVER% -E -i "%DB_DIR%02_seed_data.sql"
 if errorlevel 1 goto :sql_failed
 
 echo.
-echo [OK] Da khoi tao thanh cong 18 bang va du lieu mau cho AutoLuxDB!
+echo [OK] Da khoi tao thanh cong 18 bang va du lieu mau cho MucardiDB!
 echo Tiep theo: Cap nhat DB_PASSWORD trong backend\.env va chay:
 echo   cd d:\banxe\backend ^&^& npm run seed:passwords
 pause

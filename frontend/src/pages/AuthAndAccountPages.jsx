@@ -3,7 +3,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import { LogOut } from 'lucide-react';
 import { apiFetch } from '../api/client';
 import { useApp } from '../context/AppContext';
-import AutoLuxLogo from '../components/AutoLuxLogo';
+import MUCARDILogo from '../components/MUCARDILogo';
 import CarCard from '../components/CarCard';
 import { formatDateTime, formatVND } from '../utils/format';
 
@@ -47,7 +47,7 @@ export function LoginPage() {
       <div className="container" style={{ maxWidth: 480 }}>
         <div className="panel" style={{ padding: 32 }}>
           <div style={{ marginBottom: 22, textAlign: 'center' }}>
-            <AutoLuxLogo variant="dark" />
+            <MUCARDILogo variant="dark" />
           </div>
 
           <div className="tabs-row" style={{ marginBottom: 22, display: 'grid', gridTemplateColumns: '1fr 1fr' }}>
@@ -183,7 +183,7 @@ export function AccountPage() {
       <div className="container">
         <div className="section-header" style={{ marginBottom: 24 }}>
           <div>
-            <p className="eyebrow">Tài khoản Khách hàng AutoLux</p>
+            <p className="eyebrow">Tài khoản Khách hàng MUCARDI</p>
             <h2>{user.name} · <span className="tabular" style={{ fontWeight: 400 }}>{user.phone}</span></h2>
           </div>
           <button

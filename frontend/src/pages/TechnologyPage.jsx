@@ -68,7 +68,7 @@ export default function TechnologyPage() {
   const [pillarRef, pillarVisible] = useInView();
 
   useEffect(() => {
-    document.title = 'Công nghệ An toàn ADAS & Nền tảng Số — AutoLux Việt Nam';
+    document.title = 'Công nghệ An toàn ADAS & Nền tảng Số — MUCARDI Việt Nam';
   }, []);
 
   const currentAdas = ADAS_SYSTEMS.find((a) => a.id === activeAdas) || ADAS_SYSTEMS[0];
@@ -213,7 +213,7 @@ export default function TechnologyPage() {
           <div className="section-header">
             <div>
               <p className="eyebrow">Kiến trúc kỹ thuật & Vận hành</p>
-              <h2>Bốn trụ cột công nghệ tại AutoLux</h2>
+              <h2>Bốn trụ cột công nghệ tại MUCARDI</h2>
             </div>
             <Link to="/dich-vu" className="btn btn--navy">
               Tiếp theo: Dịch vụ & Hậu mãi <ArrowRight size={15} />

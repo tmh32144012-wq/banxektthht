@@ -24,7 +24,7 @@ export default function OffersPage() {
   const [countdown, setCountdown] = useState(getMonthEndRemaining);
 
   useEffect(() => {
-    document.title = 'Ưu đãi & Đặc quyền Tháng này — AutoLux Việt Nam';
+    document.title = 'Ưu đãi & Đặc quyền Tháng này — MUCARDI Việt Nam';
     apiFetch('/cars')
       .then((res) => setCars(res.data))
       .catch(() => {});
@@ -50,7 +50,7 @@ export default function OffersPage() {
         <img
           className="hero__img hero-kenburns"
           src="https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?auto=format&fit=crop&w=1800&q=85"
-          alt="Chương trình ưu đãi AutoLux"
+          alt="Chương trình ưu đãi MUCARDI"
         />
         <div className="hero__scrim" />
         <div className="container hero__content" style={{ gridTemplateColumns: '1.35fr 0.65fr' }}>

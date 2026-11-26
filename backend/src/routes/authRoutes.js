@@ -89,7 +89,7 @@ router.post('/register', authLimiter, async (req, res, next) => {
       hash: await bcrypt.hash(refreshToken, 8)
     });
 
-    res.cookie('al_refresh', refreshToken, REFRESH_COOKIE_OPTIONS);
+    res.cookie('mc_refresh', refreshToken, REFRESH_COOKIE_OPTIONS);
     return res.status(201).json({ accessToken, user });
   } catch (err) {
     if (err instanceof z.ZodError) return res.status(400).json({ error: err.errors[0].message });
@@ -106,7 +106,7 @@ router.post('/login', authLimiter, async (req, res, next) => {
       return res.status(400).json({ error: 'Vui lòng nhập SĐT/Email và mật khẩu.' });
     }
 
-    // Kiểm tra Staff trước (email nội bộ @autolux.vn)
+    // Kiểm tra Staff trước (email nội bộ @mucardi.vn)
     const staff = await findStaffByEmail(identifier);
     if (staff) {
       if (!staff.TrangThaiHoatDong) {
@@ -123,7 +123,7 @@ router.post('/login', authLimiter, async (req, res, next) => {
         id: user.id,
         hash: await bcrypt.hash(refreshToken, 8)
       });
-      res.cookie('al_refresh', refreshToken, REFRESH_COOKIE_OPTIONS);
+      res.cookie('mc_refresh', refreshToken, REFRESH_COOKIE_OPTIONS);
       return res.json({ accessToken, user });
     }
 
@@ -143,7 +143,7 @@ router.post('/login', authLimiter, async (req, res, next) => {
       id: user.id,
       hash: await bcrypt.hash(refreshToken, 8)
     });
-    res.cookie('al_refresh', refreshToken, REFRESH_COOKIE_OPTIONS);
+    res.cookie('mc_refresh', refreshToken, REFRESH_COOKIE_OPTIONS);
     return res.json({ accessToken, user });
   } catch (err) {
     return next(err);
@@ -152,7 +152,7 @@ router.post('/login', authLimiter, async (req, res, next) => {
 
 // 3. Cấp lại Access Token từ HttpOnly Refresh Cookie (kiểm tra trạng thái hoạt động & hash)
 router.post('/refresh', async (req, res) => {
-  const token = req.cookies?.al_refresh;
+  const token = req.cookies?.mc_refresh;
   if (!token) return res.status(401).json({ error: 'Không tìm thấy Refresh Token.' });
 
   try {
@@ -188,7 +188,7 @@ router.post('/logout', requireAuth, async (req, res, next) => {
       id: req.user.id,
       hash: null
     });
-    res.clearCookie('al_refresh');
+    res.clearCookie('mc_refresh');
     return res.json({ message: 'Đăng xuất thành công.' });
   } catch (err) {
     return next(err);
@@ -218,8 +218,8 @@ router.post('/otp/request', guestFormLimiter, async (req, res, next) => {
     await enqueueNotification({
       kenh: 'SMS',
       nguoiNhan: phone,
-      tieuDe: 'Mã OTP AutoLux',
-      noiDung: `Ma xac thuc AutoLux cua quy khach la ${code}. Co hieu luc trong 3 phut.`
+      tieuDe: 'Mã OTP MUCARDI',
+      noiDung: `Ma xac thuc MUCARDI cua quy khach la ${code}. Co hieu luc trong 3 phut.`
     });
 
     return res.json({

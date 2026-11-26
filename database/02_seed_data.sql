@@ -1,11 +1,11 @@
 /* ============================================================================
-   AUTOLUX VIỆT NAM — DỮ LIỆU MẪU THỰC TẾ (SEED DATA - PRODUCTION GRADE)
+   MUCARDI VIỆT NAM — DỮ LIỆU MẪU THỰC TẾ (SEED DATA - PRODUCTION GRADE)
    Tệp: 02_seed_data.sql
    Chạy sau 01_schema.sql. Dùng IDENTITY_INSERT để bảo đảm khóa ngoại nhất quán.
    Hãng xe: Toyota, Hyundai, Mazda, VinFast, Mercedes-Benz (11 dòng / 22 phiên bản).
    ============================================================================ */
 
-USE AutoLuxDB;
+USE MucardiDB;
 GO
 
 SET NOCOUNT ON;
@@ -29,10 +29,10 @@ GO
    ============================================================================ */
 SET IDENTITY_INSERT dbo.Showroom ON;
 INSERT INTO dbo.Showroom (MaShowroom, TenShowroom, DiaChi, TinhThanh, Hotline, Email, ToaDoGPS, GioMoCua, KhuVucBienSo) VALUES
-(1, N'AutoLux Tây Hồ',        N'Số 68 Võ Chí Công, Phường Xuân La, Quận Tây Hồ, Hà Nội',                N'Hà Nội',         '1900 8868', 'tayho@autolux.vn',     '21.0694,105.8041', N'08:00 - 20:30 (Thứ 2 - CN)', 1),
-(2, N'AutoLux Phú Mỹ Hưng',   N'Số 128 Nguyễn Văn Linh, Phường Tân Phú, Quận 7, TP. Hồ Chí Minh',       N'TP. Hồ Chí Minh','1900 8869', 'phumyhung@autolux.vn', '10.7295,106.7219', N'08:00 - 21:00 (Thứ 2 - CN)', 1),
-(3, N'AutoLux Hải Châu',      N'Số 245 Đường 2 Tháng 9, Phường Hòa Cường Bắc, Quận Hải Châu, Đà Nẵng',  N'Đà Nẵng',        '1900 8870', 'haichau@autolux.vn',   '16.0471,108.2208', N'08:00 - 20:00 (Thứ 2 - CN)', 2),
-(4, N'AutoLux Ninh Kiều',     N'Số 88 Đường 3 Tháng 2, Phường Hưng Lợi, Quận Ninh Kiều, Cần Thơ',       N'Cần Thơ',        '1900 8871', 'ninhkieu@autolux.vn',  '10.0258,105.7685', N'08:00 - 19:30 (Thứ 2 - CN)', 2);
+(1, N'MUCARDI Tây Hồ',        N'Số 68 Võ Chí Công, Phường Xuân La, Quận Tây Hồ, Hà Nội',                N'Hà Nội',         '1900 8868', 'tayho@mucardi.vn',     '21.0694,105.8041', N'08:00 - 20:30 (Thứ 2 - CN)', 1),
+(2, N'MUCARDI Phú Mỹ Hưng',   N'Số 128 Nguyễn Văn Linh, Phường Tân Phú, Quận 7, TP. Hồ Chí Minh',       N'TP. Hồ Chí Minh','1900 8869', 'phumyhung@mucardi.vn', '10.7295,106.7219', N'08:00 - 21:00 (Thứ 2 - CN)', 1),
+(3, N'MUCARDI Hải Châu',      N'Số 245 Đường 2 Tháng 9, Phường Hòa Cường Bắc, Quận Hải Châu, Đà Nẵng',  N'Đà Nẵng',        '1900 8870', 'haichau@mucardi.vn',   '16.0471,108.2208', N'08:00 - 20:00 (Thứ 2 - CN)', 2),
+(4, N'MUCARDI Ninh Kiều',     N'Số 88 Đường 3 Tháng 2, Phường Hưng Lợi, Quận Ninh Kiều, Cần Thơ',       N'Cần Thơ',        '1900 8871', 'ninhkieu@mucardi.vn',  '10.0258,105.7685', N'08:00 - 19:30 (Thứ 2 - CN)', 2);
 SET IDENTITY_INSERT dbo.Showroom OFF;
 GO
 
@@ -120,72 +120,72 @@ GO
    ============================================================================ */
 SET IDENTITY_INSERT dbo.CarColor_Media ON;
 INSERT INTO dbo.CarColor_Media (MaMau, MaPhienBan, TenMau, MaHex, AnhNgoaiThat, AnhNoiThat, Link360) VALUES
-(1,  1, N'Trắng Ngọc Trai', '#F2F3F5', N'https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/camry-20q-white'),
-(2,  1, N'Đen Ánh Kim',     '#141414', N'https://images.unsplash.com/photo-1619682817481-e994891cd1f5?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/camry-20q-black'),
-(3,  1, N'Đỏ Pha Lê',       '#A81B24', N'https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/camry-20q-red'),
-(4,  2, N'Trắng Ngọc Trai', '#F2F3F5', N'https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/camry-hev-white'),
-(5,  2, N'Xanh Navy Đậm',   '#0F1B29', N'https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/camry-hev-navy'),
-(6,  2, N'Đen Titan',       '#181A1F', N'https://images.unsplash.com/photo-1619682817481-e994891cd1f5?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/camry-hev-black'),
-(7,  3, N'Bạc Ánh Tím',     '#BFC5CE', N'https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/veloz-cvt-silver'),
-(8,  3, N'Trắng Ngọc Trai', '#F4F5F7', N'https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/veloz-cvt-white'),
-(9,  3, N'Đen Tuyền',       '#141414', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/veloz-cvt-black'),
-(10, 4, N'Trắng Ngọc Trai', '#F4F5F7', N'https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/veloz-top-white'),
-(11, 4, N'Đỏ Đậm',          '#8E161E', N'https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/veloz-top-red'),
-(12, 4, N'Bạc Titan',       '#A8B0BA', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/veloz-top-silver'),
-(13, 5, N'Xám Đậm',         '#4A5058', N'https://images.unsplash.com/photo-1559416523-140ddc3d238c?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/hilux-24-grey'),
-(14, 5, N'Trắng Ngọc Trai', '#F4F5F7', N'https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/hilux-24-white'),
-(15, 5, N'Đen Ánh Kim',     '#17191C', N'https://images.unsplash.com/photo-1559416523-140ddc3d238c?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/hilux-24-black'),
-(16, 6, N'Đỏ Cảm Xúc',      '#B81D24', N'https://images.unsplash.com/photo-1559416523-140ddc3d238c?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/hilux-28-red'),
-(17, 6, N'Đen Titan',       '#141414', N'https://images.unsplash.com/photo-1559416523-140ddc3d238c?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/hilux-28-black'),
-(18, 6, N'Trắng Ngọc Trai', '#F2F3F5', N'https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/hilux-28-white'),
-(19, 7, N'Xám Titan',       '#555C66', N'https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/tucson-20-grey'),
-(20, 7, N'Trắng Kem',       '#F3F4F6', N'https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/tucson-20-white'),
-(21, 7, N'Đen Phantom',     '#141414', N'https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/tucson-20-black'),
-(22, 8, N'Đỏ Đô Crimson',   '#9F1825', N'https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/tucson-turbo-red'),
-(23, 8, N'Xanh Lục Bảo',    '#1B3A36', N'https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/tucson-turbo-green'),
-(24, 8, N'Đen Phantom',     '#141414', N'https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/tucson-turbo-black'),
-(25, 9, N'Trắng Ngọc Trai', '#F4F5F7', N'https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/santafe-exc-white'),
-(26, 9, N'Đen Abyss',       '#121418', N'https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/santafe-exc-black'),
-(27, 9, N'Vàng Cát',        '#A68F72', N'https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/santafe-exc-sand'),
-(28, 10, N'Xanh Lục Rừng',  '#1E332D', N'https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/santafe-cal-green'),
-(29, 10, N'Đen Abyss',      '#121418', N'https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/santafe-cal-black'),
-(30, 10, N'Trắng Ngọc Trai','#F4F5F7', N'https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/santafe-cal-white'),
-(31, 11, N'Đỏ Soul Red',    '#B31521', N'https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/cx5-deluxe-red'),
-(32, 11, N'Trắng Tuyết',    '#F5F6F8', N'https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/cx5-deluxe-white'),
-(33, 11, N'Xám Machine',    '#596068', N'https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/cx5-deluxe-grey'),
-(34, 12, N'Đỏ Soul Red',    '#B31521', N'https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/cx5-sig-red'),
-(35, 12, N'Xanh Deep Crystal','#0F223A',N'https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/cx5-sig-navy'),
-(36, 12, N'Trắng Tuyết',    '#F5F6F8', N'https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/cx5-sig-white'),
-(37, 13, N'Đỏ Soul Red',    '#B31521', N'https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/mazda3-lux-red'),
-(38, 13, N'Trắng Ngọc Trai','#F2F3F5', N'https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/mazda3-lux-white'),
-(39, 13, N'Xám Polymetal',  '#69737D', N'https://images.unsplash.com/photo-1619682817481-e994891cd1f5?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/mazda3-lux-grey'),
-(40, 14, N'Xám Machine',    '#545B63', N'https://images.unsplash.com/photo-1619682817481-e994891cd1f5?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/mazda3-pre-grey'),
-(41, 14, N'Đỏ Soul Red',    '#B31521', N'https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/mazda3-pre-red'),
-(42, 14, N'Đen Jet Black',  '#141414', N'https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/mazda3-pre-black'),
-(43, 15, N'Trắng Brahminy', '#F5F6F8', N'https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/vf8-eco-white'),
-(44, 15, N'Xanh VinFast',   '#13355E', N'https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/vf8-eco-blue'),
-(45, 15, N'Đen Jet Black',  '#141414', N'https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/vf8-eco-black'),
-(46, 16, N'Đỏ Crimson',     '#9E1823', N'https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/vf8-plus-red'),
-(47, 16, N'Xanh Deep Ocean','#163638', N'https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/vf8-plus-green'),
-(48, 16, N'Trắng Brahminy', '#F5F6F8', N'https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/vf8-plus-white'),
-(49, 17, N'Đen Jet Black',  '#141414', N'https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/vf9-eco-black'),
-(50, 17, N'Xám Neptune',    '#5D656E', N'https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/vf9-eco-grey'),
-(51, 17, N'Trắng Brahminy', '#F4F5F7', N'https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/vf9-eco-white'),
-(52, 18, N'Xanh Deep Ocean','#133036', N'https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/vf9-plus-ocean'),
-(53, 18, N'Đen Jet Black',  '#141414', N'https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/vf9-plus-black'),
-(54, 18, N'Đỏ Crimson',     '#9E1823', N'https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/vf9-plus-red'),
-(55, 19, N'Trắng Polar',    '#F6F7F9', N'https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/glc200-white'),
-(56, 19, N'Đen Obsidian',   '#111317', N'https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/glc200-black'),
-(57, 19, N'Xám Graphite',   '#434952', N'https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/glc200-grey'),
-(58, 20, N'Đen Obsidian',   '#111317', N'https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/glc300-black'),
-(59, 20, N'Trắng Polar',    '#F6F7F9', N'https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/glc300-white'),
-(60, 20, N'Đỏ Hyacinth',    '#9B1C24', N'https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/glc300-red'),
-(61, 21, N'Đen Obsidian',   '#111317', N'https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/e200-black'),
-(62, 21, N'Trắng Polar',    '#F6F7F9', N'https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/e200-white'),
-(63, 21, N'Xanh Nautic',    '#132540', N'https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/e200-navy'),
-(64, 22, N'Xám Graphite',   '#414852', N'https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/e300-grey'),
-(65, 22, N'Đen Obsidian',   '#111317', N'https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/e300-black'),
-(66, 22, N'Trắng Polar',    '#F6F7F9', N'https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://autolux.vn/360/e300-white');
+(1,  1, N'Trắng Ngọc Trai', '#F2F3F5', N'https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/camry-20q-white'),
+(2,  1, N'Đen Ánh Kim',     '#141414', N'https://images.unsplash.com/photo-1619682817481-e994891cd1f5?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/camry-20q-black'),
+(3,  1, N'Đỏ Pha Lê',       '#A81B24', N'https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/camry-20q-red'),
+(4,  2, N'Trắng Ngọc Trai', '#F2F3F5', N'https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/camry-hev-white'),
+(5,  2, N'Xanh Navy Đậm',   '#0F1B29', N'https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/camry-hev-navy'),
+(6,  2, N'Đen Titan',       '#181A1F', N'https://images.unsplash.com/photo-1619682817481-e994891cd1f5?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/camry-hev-black'),
+(7,  3, N'Bạc Ánh Tím',     '#BFC5CE', N'https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/veloz-cvt-silver'),
+(8,  3, N'Trắng Ngọc Trai', '#F4F5F7', N'https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/veloz-cvt-white'),
+(9,  3, N'Đen Tuyền',       '#141414', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/veloz-cvt-black'),
+(10, 4, N'Trắng Ngọc Trai', '#F4F5F7', N'https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/veloz-top-white'),
+(11, 4, N'Đỏ Đậm',          '#8E161E', N'https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/veloz-top-red'),
+(12, 4, N'Bạc Titan',       '#A8B0BA', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/veloz-top-silver'),
+(13, 5, N'Xám Đậm',         '#4A5058', N'https://images.unsplash.com/photo-1559416523-140ddc3d238c?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/hilux-24-grey'),
+(14, 5, N'Trắng Ngọc Trai', '#F4F5F7', N'https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/hilux-24-white'),
+(15, 5, N'Đen Ánh Kim',     '#17191C', N'https://images.unsplash.com/photo-1559416523-140ddc3d238c?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/hilux-24-black'),
+(16, 6, N'Đỏ Cảm Xúc',      '#B81D24', N'https://images.unsplash.com/photo-1559416523-140ddc3d238c?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/hilux-28-red'),
+(17, 6, N'Đen Titan',       '#141414', N'https://images.unsplash.com/photo-1559416523-140ddc3d238c?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/hilux-28-black'),
+(18, 6, N'Trắng Ngọc Trai', '#F2F3F5', N'https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/hilux-28-white'),
+(19, 7, N'Xám Titan',       '#555C66', N'https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/tucson-20-grey'),
+(20, 7, N'Trắng Kem',       '#F3F4F6', N'https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/tucson-20-white'),
+(21, 7, N'Đen Phantom',     '#141414', N'https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/tucson-20-black'),
+(22, 8, N'Đỏ Đô Crimson',   '#9F1825', N'https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/tucson-turbo-red'),
+(23, 8, N'Xanh Lục Bảo',    '#1B3A36', N'https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/tucson-turbo-green'),
+(24, 8, N'Đen Phantom',     '#141414', N'https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/tucson-turbo-black'),
+(25, 9, N'Trắng Ngọc Trai', '#F4F5F7', N'https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/santafe-exc-white'),
+(26, 9, N'Đen Abyss',       '#121418', N'https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/santafe-exc-black'),
+(27, 9, N'Vàng Cát',        '#A68F72', N'https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/santafe-exc-sand'),
+(28, 10, N'Xanh Lục Rừng',  '#1E332D', N'https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/santafe-cal-green'),
+(29, 10, N'Đen Abyss',      '#121418', N'https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/santafe-cal-black'),
+(30, 10, N'Trắng Ngọc Trai','#F4F5F7', N'https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/santafe-cal-white'),
+(31, 11, N'Đỏ Soul Red',    '#B31521', N'https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/cx5-deluxe-red'),
+(32, 11, N'Trắng Tuyết',    '#F5F6F8', N'https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/cx5-deluxe-white'),
+(33, 11, N'Xám Machine',    '#596068', N'https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/cx5-deluxe-grey'),
+(34, 12, N'Đỏ Soul Red',    '#B31521', N'https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/cx5-sig-red'),
+(35, 12, N'Xanh Deep Crystal','#0F223A',N'https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/cx5-sig-navy'),
+(36, 12, N'Trắng Tuyết',    '#F5F6F8', N'https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/cx5-sig-white'),
+(37, 13, N'Đỏ Soul Red',    '#B31521', N'https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/mazda3-lux-red'),
+(38, 13, N'Trắng Ngọc Trai','#F2F3F5', N'https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/mazda3-lux-white'),
+(39, 13, N'Xám Polymetal',  '#69737D', N'https://images.unsplash.com/photo-1619682817481-e994891cd1f5?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/mazda3-lux-grey'),
+(40, 14, N'Xám Machine',    '#545B63', N'https://images.unsplash.com/photo-1619682817481-e994891cd1f5?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/mazda3-pre-grey'),
+(41, 14, N'Đỏ Soul Red',    '#B31521', N'https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/mazda3-pre-red'),
+(42, 14, N'Đen Jet Black',  '#141414', N'https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/mazda3-pre-black'),
+(43, 15, N'Trắng Brahminy', '#F5F6F8', N'https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/vf8-eco-white'),
+(44, 15, N'Xanh VinFast',   '#13355E', N'https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/vf8-eco-blue'),
+(45, 15, N'Đen Jet Black',  '#141414', N'https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/vf8-eco-black'),
+(46, 16, N'Đỏ Crimson',     '#9E1823', N'https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/vf8-plus-red'),
+(47, 16, N'Xanh Deep Ocean','#163638', N'https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/vf8-plus-green'),
+(48, 16, N'Trắng Brahminy', '#F5F6F8', N'https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/vf8-plus-white'),
+(49, 17, N'Đen Jet Black',  '#141414', N'https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/vf9-eco-black'),
+(50, 17, N'Xám Neptune',    '#5D656E', N'https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/vf9-eco-grey'),
+(51, 17, N'Trắng Brahminy', '#F4F5F7', N'https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/vf9-eco-white'),
+(52, 18, N'Xanh Deep Ocean','#133036', N'https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/vf9-plus-ocean'),
+(53, 18, N'Đen Jet Black',  '#141414', N'https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/vf9-plus-black'),
+(54, 18, N'Đỏ Crimson',     '#9E1823', N'https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/vf9-plus-red'),
+(55, 19, N'Trắng Polar',    '#F6F7F9', N'https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/glc200-white'),
+(56, 19, N'Đen Obsidian',   '#111317', N'https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/glc200-black'),
+(57, 19, N'Xám Graphite',   '#434952', N'https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/glc200-grey'),
+(58, 20, N'Đen Obsidian',   '#111317', N'https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/glc300-black'),
+(59, 20, N'Trắng Polar',    '#F6F7F9', N'https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/glc300-white'),
+(60, 20, N'Đỏ Hyacinth',    '#9B1C24', N'https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/glc300-red'),
+(61, 21, N'Đen Obsidian',   '#111317', N'https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/e200-black'),
+(62, 21, N'Trắng Polar',    '#F6F7F9', N'https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/e200-white'),
+(63, 21, N'Xanh Nautic',    '#132540', N'https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/e200-navy'),
+(64, 22, N'Xám Graphite',   '#414852', N'https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/e300-grey'),
+(65, 22, N'Đen Obsidian',   '#111317', N'https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/e300-black'),
+(66, 22, N'Trắng Polar',    '#F6F7F9', N'https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&w=1400&q=85', N'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85', N'https://mucardi.vn/360/e300-white');
 SET IDENTITY_INSERT dbo.CarColor_Media OFF;
 GO
 
@@ -239,8 +239,8 @@ INSERT INTO dbo.CarInventory (MaXeKho, MaPhienBan, MaMau, SoKhungVIN, SoMay, MaS
 (42, 20,59, 'RLM254647TV100004', 'M254-9902002', 2, N'Xe lái thử',            NULL, 0, NULL, NULL, NULL, NULL),
 (43, 21,61, 'RLM214043TV110001', 'M254-9903001', 1, N'Sẵn sàng tại showroom', NULL, 0, NULL, NULL, NULL, NULL),
 (44, 22,64, 'RLM214047TV110002', 'M254-9904001', 2, N'Đang về cảng',          NULL, 0, NULL, NULL, NULL, NULL),
--- 2 Xe đã qua sử dụng bảo hành chính hãng AutoLux Certified
-(46, 12,34, 'RL1KF4W88P0699001', 'PY-3399001',   1, N'Sẵn sàng tại showroom', NULL, 1, 22500, 2024, 845000000, N'Bảo dưỡng định kỳ đầy đủ tại Mazda Tây Hồ, kiểm định 176 hạng mục AutoLux Certified, bảo hành 12 tháng.'),
+-- 2 Xe đã qua sử dụng bảo hành chính hãng MUCARDI Certified
+(46, 12,34, 'RL1KF4W88P0699001', 'PY-3399001',   1, N'Sẵn sàng tại showroom', NULL, 1, 22500, 2024, 845000000, N'Bảo dưỡng định kỳ đầy đủ tại Mazda Tây Hồ, kiểm định 176 hạng mục MUCARDI Certified, bảo hành 12 tháng.'),
 (47, 19,56, 'RLM254643PV109902', 'M254-9999002', 2, N'Sẵn sàng tại showroom', NULL, 1, 16800, 2024, 1980000000,N'1 chủ từ đầu, đầy đủ lịch sử hãng Mercedes-Benz, cam kết không đâm đụng thủy kích.');
 SET IDENTITY_INSERT dbo.CarInventory OFF;
 GO
@@ -248,25 +248,25 @@ GO
 /* ============================================================================
    8. STAFF_USER (8 Nhân sự RBAC — Mật khẩu mặc định đồng bộ bằng bcrypt ở Backend)
    ============================================================================ */
-DECLARE @Hash NVARCHAR(255) = N'$2a$10$AutoLuxDemoSeedHashPlaceholder2026ReplaceBySync';
+DECLARE @Hash NVARCHAR(255) = N'$2a$10$MUCARDIDemoSeedHashPlaceholder2026ReplaceBySync';
 
 SET IDENTITY_INSERT dbo.Staff_User ON;
 INSERT INTO dbo.Staff_User (MaNV, HoTen, Email, SoDienThoai, MaShowroom, ChucVu, VaiTro, MatKhauHash) VALUES
-(1, N'Nguyễn Văn Thành',  N'admin@autolux.vn',        '0908123456', 1, N'Giám đốc Kinh doanh',          'Admin',       @Hash),
-(2, N'Trần Minh Quân',    N'sales.hn@autolux.vn',     '0912345001', 1, N'Chuyên viên Tư vấn Bán hàng',  'Sales',       @Hash),
-(3, N'Lê Hoàng Phúc',     N'sales.hcm@autolux.vn',    '0912345002', 2, N'Chuyên viên Tư vấn Bán hàng',  'Sales',       @Hash),
-(4, N'Phạm Thảo Vy',      N'sales.dn@autolux.vn',     '0912345003', 3, N'Chuyên viên Tư vấn Bán hàng',  'Sales',       @Hash),
-(5, N'Vũ Đức Anh',        N'coord.hn@autolux.vn',     '0912345004', 1, N'Điều phối Lái thử & Thẩm định','Coordinator', @Hash),
-(6, N'Đặng Quốc Bảo',     N'coord.hcm@autolux.vn',    '0912345005', 2, N'Điều phối Lái thử & Thẩm định','Coordinator', @Hash),
-(7, N'Ngô Thanh Hương',   N'ketoan.hn@autolux.vn',    '0912345006', 1, N'Kế toán Trưởng Showroom',      'Accountant',  @Hash),
-(8, N'Bùi Thị Lan Anh',   N'ketoan.hcm@autolux.vn',   '0912345007', 2, N'Kế toán Công nợ & Đặt cọc',    'Accountant',  @Hash);
+(1, N'Nguyễn Văn Thành',  N'admin@mucardi.vn',        '0908123456', 1, N'Giám đốc Kinh doanh',          'Admin',       @Hash),
+(2, N'Trần Minh Quân',    N'sales.hn@mucardi.vn',     '0912345001', 1, N'Chuyên viên Tư vấn Bán hàng',  'Sales',       @Hash),
+(3, N'Lê Hoàng Phúc',     N'sales.hcm@mucardi.vn',    '0912345002', 2, N'Chuyên viên Tư vấn Bán hàng',  'Sales',       @Hash),
+(4, N'Phạm Thảo Vy',      N'sales.dn@mucardi.vn',     '0912345003', 3, N'Chuyên viên Tư vấn Bán hàng',  'Sales',       @Hash),
+(5, N'Vũ Đức Anh',        N'coord.hn@mucardi.vn',     '0912345004', 1, N'Điều phối Lái thử & Thẩm định','Coordinator', @Hash),
+(6, N'Đặng Quốc Bảo',     N'coord.hcm@mucardi.vn',    '0912345005', 2, N'Điều phối Lái thử & Thẩm định','Coordinator', @Hash),
+(7, N'Ngô Thanh Hương',   N'ketoan.hn@mucardi.vn',    '0912345006', 1, N'Kế toán Trưởng Showroom',      'Accountant',  @Hash),
+(8, N'Bùi Thị Lan Anh',   N'ketoan.hcm@mucardi.vn',   '0912345007', 2, N'Kế toán Công nợ & Đặt cọc',    'Accountant',  @Hash);
 SET IDENTITY_INSERT dbo.Staff_User OFF;
 GO
 
 /* ============================================================================
    9. CUSTOMER (8 Khách hàng — hỗ trợ Guest Lead & Consent NĐ 13/2023/NĐ-CP)
    ============================================================================ */
-DECLARE @CustHash NVARCHAR(255) = N'$2a$10$AutoLuxDemoSeedHashPlaceholder2026ReplaceBySync';
+DECLARE @CustHash NVARCHAR(255) = N'$2a$10$MUCARDIDemoSeedHashPlaceholder2026ReplaceBySync';
 
 SET IDENTITY_INSERT dbo.Customer ON;
 INSERT INTO dbo.Customer (MaKH, HoTen, SoDienThoai, Email, DiaChi, SoCCCD, MatKhauHash, OAuthProvider, XeYeuThich, MaNVPhuTrach, TrangThaiLead, XeQuanTam, GhiChuTuVan, DongYDuLieuCaNhan, ThoiDiemDongY) VALUES
@@ -286,12 +286,12 @@ GO
    ============================================================================ */
 SET IDENTITY_INSERT dbo.TestDriveBooking ON;
 INSERT INTO dbo.TestDriveBooking (MaLichHen, MaKH, MaPhienBan, MaShowroom, HinhThuc, DiaChiHen, NgayGioHen, AnhGPLX, TrangThai, MaNV, MaXeLaiThu, MaHenQR, GhiChu) VALUES
-(1, 3, 16, 1, N'Tại nhà',      N'Số 24 Quảng An, Tây Hồ, Hà Nội',         DATEADD(MINUTE, 570,  CAST(DATEADD(DAY,  1, CAST(GETDATE() AS DATE)) AS DATETIME2(0))), N'gplx-sample-01.jpg', N'Đã xếp xe & NV', 2, 36, 'AL-TD-20261125-001', N'Khách có bằng B2, yêu cầu mang theo bảng tính trả góp VIB.'),
-(2, 4, 20, 2, N'Tại Showroom', N'AutoLux Phú Mỹ Hưng, Quận 7, TP.HCM',  DATEADD(MINUTE, 840,  CAST(DATEADD(DAY,  1, CAST(GETDATE() AS DATE)) AS DATETIME2(0))), N'gplx-sample-02.jpg', N'Đã xếp xe & NV', 3, 42, 'AL-TD-20261125-002', N'Chuẩn bị GLC 300 trắng Polar.'),
-(3, 1, 2,  1, N'Tại Showroom', N'AutoLux Tây Hồ, Hà Nội',               DATEADD(MINUTE, 600,  CAST(DATEADD(DAY, -3, CAST(GETDATE() AS DATE)) AS DATETIME2(0))), N'gplx-sample-03.jpg', N'Đã lái thử',    2, 5,  'AL-TD-20261121-003', N'Khách rất hài lòng độ êm của Camry HEV, đã chuyển sang đặt cọc.'),
-(4, 2, 8,  2, N'Tại Showroom', N'AutoLux Phú Mỹ Hưng, Quận 7, TP.HCM',  DATEADD(MINUTE, 930,  CAST(DATEADD(DAY, -2, CAST(GETDATE() AS DATE)) AS DATETIME2(0))), N'gplx-sample-04.jpg', N'Đã lái thử',    3, 17, 'AL-TD-20261122-004', N'Khách đã đặt cọc Tucson 1.6 Turbo sau buổi lái thử.'),
-(5, 5, 12, 3, N'Tại Showroom', N'AutoLux Hải Châu, Đà Nẵng',            DATEADD(MINUTE, 540,  CAST(DATEADD(DAY,  2, CAST(GETDATE() AS DATE)) AS DATETIME2(0))), N'gplx-sample-05.jpg', N'Chờ duyệt',     4, NULL,'AL-TD-20261126-005', N'Chờ điều phối viên xác nhận xe lái thử CX-5.'),
-(6, 8, 15, 2, N'Tại nhà',      N'Vinhomes Central Park, Bình Thạnh, HCM', DATEADD(MINUTE, 960,  CAST(DATEADD(DAY,  3, CAST(GETDATE() AS DATE)) AS DATETIME2(0))), N'gplx-sample-06.jpg', N'Chờ duyệt',     NULL,NULL,'AL-TD-20261127-006', N'Khách đăng ký lái thử cuối tuần.');
+(1, 3, 16, 1, N'Tại nhà',      N'Số 24 Quảng An, Tây Hồ, Hà Nội',         DATEADD(MINUTE, 570,  CAST(DATEADD(DAY,  1, CAST(GETDATE() AS DATE)) AS DATETIME2(0))), N'gplx-sample-01.jpg', N'Đã xếp xe & NV', 2, 36, 'MC-TD-20261125-001', N'Khách có bằng B2, yêu cầu mang theo bảng tính trả góp VIB.'),
+(2, 4, 20, 2, N'Tại Showroom', N'MUCARDI Phú Mỹ Hưng, Quận 7, TP.HCM',  DATEADD(MINUTE, 840,  CAST(DATEADD(DAY,  1, CAST(GETDATE() AS DATE)) AS DATETIME2(0))), N'gplx-sample-02.jpg', N'Đã xếp xe & NV', 3, 42, 'MC-TD-20261125-002', N'Chuẩn bị GLC 300 trắng Polar.'),
+(3, 1, 2,  1, N'Tại Showroom', N'MUCARDI Tây Hồ, Hà Nội',               DATEADD(MINUTE, 600,  CAST(DATEADD(DAY, -3, CAST(GETDATE() AS DATE)) AS DATETIME2(0))), N'gplx-sample-03.jpg', N'Đã lái thử',    2, 5,  'MC-TD-20261121-003', N'Khách rất hài lòng độ êm của Camry HEV, đã chuyển sang đặt cọc.'),
+(4, 2, 8,  2, N'Tại Showroom', N'MUCARDI Phú Mỹ Hưng, Quận 7, TP.HCM',  DATEADD(MINUTE, 930,  CAST(DATEADD(DAY, -2, CAST(GETDATE() AS DATE)) AS DATETIME2(0))), N'gplx-sample-04.jpg', N'Đã lái thử',    3, 17, 'MC-TD-20261122-004', N'Khách đã đặt cọc Tucson 1.6 Turbo sau buổi lái thử.'),
+(5, 5, 12, 3, N'Tại Showroom', N'MUCARDI Hải Châu, Đà Nẵng',            DATEADD(MINUTE, 540,  CAST(DATEADD(DAY,  2, CAST(GETDATE() AS DATE)) AS DATETIME2(0))), N'gplx-sample-05.jpg', N'Chờ duyệt',     4, NULL,'MC-TD-20261126-005', N'Chờ điều phối viên xác nhận xe lái thử CX-5.'),
+(6, 8, 15, 2, N'Tại nhà',      N'Vinhomes Central Park, Bình Thạnh, HCM', DATEADD(MINUTE, 960,  CAST(DATEADD(DAY,  3, CAST(GETDATE() AS DATE)) AS DATETIME2(0))), N'gplx-sample-06.jpg', N'Chờ duyệt',     NULL,NULL,'MC-TD-20261127-006', N'Khách đăng ký lái thử cuối tuần.');
 SET IDENTITY_INSERT dbo.TestDriveBooking OFF;
 GO
 
@@ -368,7 +368,7 @@ INSERT INTO dbo.NewsArticle (TieuDe, Slug, DanhMuc, TomTat, NoiDung, AnhDaiDien,
  'danh-gia-toyota-camry-2-5-hev-2026', N'Đánh giá xe',
  N'Trải nghiệm thực tế 500km đường hỗn hợp Hà Nội – Hạ Long với thế hệ Hybrid thứ 5 trên Camry 2026 và gói Toyota Safety Sense 3.0.',
  N'Thế hệ Camry 2026 chuyển mình mạnh mẽ ở hệ truyền động Hybrid thế hệ 5 với tổng công suất 225 mã lực nhưng độ ồn khoang cabin giảm rõ rệt ở dải tốc độ 80–120 km/h...',
- N'https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?auto=format&fit=crop&w=1200&q=85', N'Ban Biên Tập AutoLux', 1840),
+ N'https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?auto=format&fit=crop&w=1200&q=85', N'Ban Biên Tập MUCARDI', 1840),
 (N'So sánh trực diện Hyundai Tucson 1.6 Turbo vs Mazda CX-5 2.5 Signature',
  'so-sanh-hyundai-tucson-turbo-vs-mazda-cx-5-signature', N'Đánh giá xe',
  N'Cùng tầm giá 979 triệu VNĐ, chọn cảm giác tăng áp 7-DCT cùng màn hình cong của Tucson hay nội thất Nappa và 10 loa Bose trên CX-5?',
@@ -378,12 +378,12 @@ INSERT INTO dbo.NewsArticle (TieuDe, Slug, DanhMuc, TomTat, NoiDung, AnhDaiDien,
  'cap-nhat-bieu-phi-lan-banh-oto-viet-nam-2026', N'Tư vấn tài chính',
  N'Hướng dẫn cách tính chính xác lệ phí trước bạ, phí biển số theo Thông tư 60/2023/TT-BTC và mức tiết kiệm khi mua xe điện VinFast.',
  N'Người mua xe điện như VinFast VF 8, VF 9 được hưởng ưu đãi lệ phí trước bạ 0%, giúp tiết kiệm từ 110 đến 200 triệu đồng so với xe xăng cùng tầm giá tại Hà Nội và TP. Hồ Chí Minh...',
- N'https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=1200&q=85', N'Phòng Tài Chính AutoLux', 3120),
+ N'https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=1200&q=85', N'Phòng Tài Chính MUCARDI', 3120),
 (N'Kinh nghiệm thẩm định Thu cũ đổi mới: 6 góc ảnh giúp định giá sát nhất',
  'kinh-nghiem-tham-dinh-thu-cu-doi-moi-oto', N'Tin tức',
  N'Chuẩn bị đầy đủ 6 góc ảnh chuẩn và lịch sử bảo dưỡng hãng giúp khách hàng nhận báo giá thu mua sơ bộ trong 60 phút kèm trợ giá lên đời đến 30 triệu.',
- N'Tại AutoLux Việt Nam, quy trình Trade-in được chuẩn hóa minh bạch theo 176 hạng mục kỹ thuật, cam kết định giá công khai theo thị trường và hỗ trợ sang tên trọn gói...',
- N'https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1200&q=85', N'Đội Ngũ Thẩm Định AutoLux', 1420);
+ N'Tại MUCARDI Việt Nam, quy trình Trade-in được chuẩn hóa minh bạch theo 176 hạng mục kỹ thuật, cam kết định giá công khai theo thị trường và hỗ trợ sang tên trọn gói...',
+ N'https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1200&q=85', N'Đội Ngũ Thẩm Định MUCARDI', 1420);
 GO
 
 /* ============================================================================
@@ -394,8 +394,8 @@ INSERT INTO dbo.AuditLog (NguoiThucHien, VaiTro, HanhDong, BangTacDong, MaBanGhi
 (N'Bùi Thị Lan Anh',  'Accountant', 'CONFIRM_DEPOSIT_FUNDS', 'CarDepositOrder', '2',    N'{"soTienCoc":15000000,"trangThai":"Đã xác nhận tiền cọc"}', '127.0.0.1');
 
 INSERT INTO dbo.NotificationOutbox (Kenh, NguoiNhan, TieuDe, NoiDung, TrangThai, SoLanThu, NgayGui) VALUES
-('ZALO_ZNS', '0988111222', N'Xác nhận đặt cọc AutoLux', N'Đơn cọc #1 (Camry 2.5 HEV TOP - VIN MR0B22HK4T0100004) đã giữ chỗ thành công trong 48 giờ.', 'SENT', 1, SYSDATETIME()),
-('SMS',      '0977333444', N'Mã hẹn lái thử AutoLux',   N'Mã hẹn AL-TD-20261125-001: Lái thử VF 8 Plus tại nhà lúc 09:30 ngày mai. TVBH: Trần Minh Quân.', 'SENT', 1, SYSDATETIME());
+('ZALO_ZNS', '0988111222', N'Xác nhận đặt cọc MUCARDI', N'Đơn cọc #1 (Camry 2.5 HEV TOP - VIN MR0B22HK4T0100004) đã giữ chỗ thành công trong 48 giờ.', 'SENT', 1, SYSDATETIME()),
+('SMS',      '0977333444', N'Mã hẹn lái thử MUCARDI',   N'Mã hẹn MC-TD-20261125-001: Lái thử VF 8 Plus tại nhà lúc 09:30 ngày mai. TVBH: Trần Minh Quân.', 'SENT', 1, SYSDATETIME());
 GO
 
 /* ============================================================================

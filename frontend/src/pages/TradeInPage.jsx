@@ -57,7 +57,7 @@ export default function TradeInPage() {
   }, [user]);
 
   useEffect(() => {
-    document.title = 'Thu cũ đổi mới (Trade-in) — Trợ giá 10–30 triệu | AutoLux Việt Nam';
+    document.title = 'Thu cũ đổi mới (Trade-in) — Trợ giá 10–30 triệu | MUCARDI Việt Nam';
     apiFetch('/cars').then((res) => setCars(res.data)).catch(() => {});
   }, []);
 
@@ -110,7 +110,7 @@ export default function TradeInPage() {
             <p className="eyebrow">Thẩm định minh bạch 176 hạng mục · FR09</p>
             <h2>Định giá xe cũ & Thu cũ đổi mới (Trade-in)</h2>
             <p className="lead">
-              Nhận báo giá sơ bộ trong 60 phút từ chuyên viên AutoLux kèm chính sách trợ giá lên đời xe mới từ 10 – 30 triệu VNĐ.
+              Nhận báo giá sơ bộ trong 60 phút từ chuyên viên MUCARDI kèm chính sách trợ giá lên đời xe mới từ 10 – 30 triệu VNĐ.
             </p>
           </div>
         </div>
@@ -201,7 +201,7 @@ export default function TradeInPage() {
 
             <div className="grid-2">
               <div className="field">
-                <label>Dòng xe mới muốn lên đời tại AutoLux</label>
+                <label>Dòng xe mới muốn lên đời tại MUCARDI</label>
                 <select value={form.xeMuonDoi} onChange={(e) => setForm({ ...form, xeMuonDoi: Number(e.target.value) })}>
                   {cars.map((c) => (
                     <option key={c.MaPhienBan} value={c.MaPhienBan}>

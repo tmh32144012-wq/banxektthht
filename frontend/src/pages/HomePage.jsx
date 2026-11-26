@@ -11,7 +11,7 @@ const HERO_SLIDES = [
   {
     eyebrow: 'Mercedes-Benz GLC 2026 · Phân phối chính hãng',
     title: 'Chuẩn mực SUV hạng sang thế hệ mới',
-    desc: 'Công nghệ Mild-Hybrid 48V EQ Boost, hệ thống 15 loa Burmester 3D và giữ chỗ số khung VIN trực tuyến trong 48 giờ tại AutoLux Việt Nam.',
+    desc: 'Công nghệ Mild-Hybrid 48V EQ Boost, hệ thống 15 loa Burmester 3D và giữ chỗ số khung VIN trực tuyến trong 48 giờ tại MUCARDI Việt Nam.',
     slug: 'mercedes-benz-glc-300-4matic',
     img: 'https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&w=1800&q=85',
     metrics: [
@@ -72,7 +72,7 @@ export default function HomePage() {
   const [locating, setLocating] = useState(false);
 
   useEffect(() => {
-    document.title = 'AutoLux Việt Nam — Hệ thống Showroom Ô tô Chính hãng';
+    document.title = 'MUCARDI Việt Nam — Hệ thống Showroom Ô tô Chính hãng';
     Promise.all([
       apiFetch('/cars'),
       apiFetch('/brands'),
@@ -269,7 +269,7 @@ export default function HomePage() {
           <div className="section-header">
             <div>
               <p className="eyebrow">Danh mục phân phối chính hãng</p>
-              <h2>Mẫu xe nổi bật tại AutoLux</h2>
+              <h2>Mẫu xe nổi bật tại MUCARDI</h2>
             </div>
             <div className="tabs-row">
               {[
@@ -395,7 +395,7 @@ export default function HomePage() {
         <div className="container">
           <div className="section-header">
             <div>
-              <p className="eyebrow eyebrow--light">AutoLux Digital Studio</p>
+              <p className="eyebrow eyebrow--light">MUCARDI Digital Studio</p>
               <h2>Trải nghiệm ngoại thất, nội thất & góc xoay 360°</h2>
             </div>
             <div style={{ display: 'flex', gap: 10, alignItems: 'center' }}>
@@ -483,7 +483,7 @@ export default function HomePage() {
           <div className="section-header">
             <div>
               <p className="eyebrow">Mạng lưới đại lý ủy quyền · FR11</p>
-              <h2>Hệ thống Showroom AutoLux toàn quốc</h2>
+              <h2>Hệ thống Showroom MUCARDI toàn quốc</h2>
             </div>
             <button type="button" className="btn btn--navy" onClick={handleFindNearestShowroom} disabled={locating}>
               <Compass size={16} />

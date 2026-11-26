@@ -140,7 +140,7 @@ export default function Car3DViewer({
   paintName = 'Xanh Navy',
   segment = 'SUV',
   fuel = 'Xăng',
-  carName = 'AutoLux 3D',
+  carName = 'MUCARDI 3D',
   height = 460
 }) {
   const mountRef = useRef(null);

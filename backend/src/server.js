@@ -9,11 +9,11 @@ async function bootstrap() {
   startBackgroundJobs();
 
   app.listen(env.port, () => {
-    console.log(`[AutoLux API] Running at http://localhost:${env.port}`);
+    console.log(`[MUCARDI API] Running at http://localhost:${env.port}`);
   });
 }
 
 bootstrap().catch((err) => {
-  console.error('[AutoLux API] Fatal startup error:', err);
+  console.error('[MUCARDI API] Fatal startup error:', err);
   process.exit(1);
 });

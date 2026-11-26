@@ -5,7 +5,7 @@ import { resetMemoryStore } from '../src/repositories/store.js';
 
 const app = createApp();
 
-async function loginAs(identifier, password = 'AutoLux@2026') {
+async function loginAs(identifier, password = 'MUCARDI@2026') {
   const res = await request(app).post('/api/auth/login').send({ identifier, password });
   expect(res.status).toBe(200);
   return { token: res.body.accessToken, cookies: res.headers['set-cookie'], user: res.body.user };
@@ -41,7 +41,7 @@ describe('Guest UX, RBAC 6 vai trò, Chống trùng lịch lái thử, Bảo v�
       ngayGioHen: slotTime.toISOString()
     });
     expect(td1.status).toBe(201);
-    expect(td1.body.data.MaHenQR).toMatch(/^AL-TD-/);
+    expect(td1.body.data.MaHenQR).toMatch(/^MC-TD-/);
 
     // 4. Đặt lịch lái thử trùng khung 90 phút trên cùng xe/showroom -> 409 + gợi ý khung kế tiếp
     const td2 = await request(app).post('/api/test-drives').send({
@@ -57,10 +57,10 @@ describe('Guest UX, RBAC 6 vai trò, Chống trùng lịch lái thử, Bảo v�
   });
 
   it('phân quyền RBAC chặt chẽ giữa Sales, Coordinator, Accountant, Admin & bảo vệ ảnh GPLX', async () => {
-    const admin = await loginAs('admin@autolux.vn');
-    const sales = await loginAs('sales.hn@autolux.vn');
-    const coord = await loginAs('coord.hn@autolux.vn');
-    const accountant = await loginAs('ketoan.hn@autolux.vn');
+    const admin = await loginAs('admin@mucardi.vn');
+    const sales = await loginAs('sales.hn@mucardi.vn');
+    const coord = await loginAs('coord.hn@mucardi.vn');
+    const accountant = await loginAs('ketoan.hn@mucardi.vn');
 
     // Sales KHÔNG được duyệt xác nhận tiền cọc (403) và KHÔNG được sửa giá xe (403)
     const salesConfirmDeposit = await request(app)
@@ -121,7 +121,7 @@ describe('Guest UX, RBAC 6 vai trò, Chống trùng lịch lái thử, Bảo v�
   });
 
   it('cấp lại token qua Refresh Cookie và thu hồi khi Logout + trả về SEO sitemap.xml & Schema.org/Car', async () => {
-    const { token, cookies } = await loginAs('admin@autolux.vn');
+    const { token, cookies } = await loginAs('admin@mucardi.vn');
 
     const refreshed = await request(app).post('/api/auth/refresh').set('Cookie', cookies);
     expect(refreshed.status).toBe(200);

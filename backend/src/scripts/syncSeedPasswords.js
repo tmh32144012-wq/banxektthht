@@ -8,7 +8,7 @@ async function syncPasswords() {
     return;
   }
 
-  const hash = await bcrypt.hash('AutoLux@2026', 10);
+  const hash = await bcrypt.hash('MUCARDI@2026', 10);
   const pool = getPool();
 
   await pool
@@ -19,7 +19,7 @@ async function syncPasswords() {
       UPDATE dbo.Customer SET MatKhauHash = @Hash WHERE MatKhauHash IS NOT NULL;
     `);
 
-  console.log('Đã đồng bộ mật khẩu bcrypt (AutoLux@2026) cho toàn bộ tài khoản mẫu trong AutoLuxDB.');
+  console.log('Đã đồng bộ mật khẩu bcrypt (MUCARDI@2026) cho toàn bộ tài khoản mẫu trong MucardiDB.');
   process.exit(0);
 }
 

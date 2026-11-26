@@ -130,7 +130,7 @@ export default function LeadModal() {
           </div>
 
           <p style={{ margin: 0, fontSize: 12, color: 'var(--muted)' }}>
-            Không cần đăng nhập tài khoản. Chuyên viên tư vấn AutoLux tại khu vực của bạn sẽ gửi bảng giá lăn bánh chi tiết qua Zalo/Email trong 15 phút.
+            Không cần đăng nhập tài khoản. Chuyên viên tư vấn MUCARDI tại khu vực của bạn sẽ gửi bảng giá lăn bánh chi tiết qua Zalo/Email trong 15 phút.
           </p>
 
           <div style={{ display: 'flex', justifyContent: 'flex-end', gap: 10 }}>

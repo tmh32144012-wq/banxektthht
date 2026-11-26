@@ -44,7 +44,7 @@ export default function TestDrivePage() {
   }, [user]);
 
   useEffect(() => {
-    document.title = 'Đăng ký lái thử trực tuyến — AutoLux Việt Nam';
+    document.title = 'Đăng ký lái thử trực tuyến — MUCARDI Việt Nam';
     Promise.all([apiFetch('/cars'), apiFetch('/showrooms')])
       .then(([cRes, sRes]) => {
         setCars(cRes.data);
@@ -166,7 +166,7 @@ export default function TestDrivePage() {
                       <div>
                         <strong>{mode}</strong>
                         <div style={{ fontSize: 12, color: 'var(--muted)' }}>
-                          {mode === 'Tại Showroom' ? 'Trải nghiệm xe & xem bảng màu thực tế' : 'Chuyên viên AutoLux mang xe tận nhà/cơ quan'}
+                          {mode === 'Tại Showroom' ? 'Trải nghiệm xe & xem bảng màu thực tế' : 'Chuyên viên MUCARDI mang xe tận nhà/cơ quan'}
                         </div>
                       </div>
                     </label>
@@ -296,7 +296,7 @@ export default function TestDrivePage() {
                   checked={form.dongYDuLieuCaNhan}
                   onChange={(e) => setForm({ ...form, dongYDuLieuCaNhan: e.target.checked })}
                 />
-                <span>Tôi đồng ý cho AutoLux Việt Nam xử lý thông tin liên hệ và ảnh GPLX cho mục đích điều phối lái thử theo Nghị định 13/2023/NĐ-CP.</span>
+                <span>Tôi đồng ý cho MUCARDI Việt Nam xử lý thông tin liên hệ và ảnh GPLX cho mục đích điều phối lái thử theo Nghị định 13/2023/NĐ-CP.</span>
               </label>
 
               <div style={{ display: 'flex', justifyContent: 'space-between', marginTop: 6 }}>
@@ -312,7 +312,7 @@ export default function TestDrivePage() {
             <div style={{ textAlign: 'center', padding: '16px 0' }}>
               <CheckCircle2 size={46} color="#146C43" style={{ marginBottom: 12 }} />
               <p className="eyebrow">Đặt lịch thành công · Đã đẩy SMS/Zalo Outbox</p>
-              <h3 style={{ margin: '0 0 8px', fontSize: 26, color: 'var(--navy)' }}>Phiếu hẹn lái thử AutoLux</h3>
+              <h3 style={{ margin: '0 0 8px', fontSize: 26, color: 'var(--navy)' }}>Phiếu hẹn lái thử MUCARDI</h3>
               <p style={{ margin: '0 0 20px', color: 'var(--muted)' }}>
                 Mã hẹn QR: <strong className="tabular" style={{ color: 'var(--red)', fontSize: 18 }}>{result.MaHenQR}</strong>
               </p>

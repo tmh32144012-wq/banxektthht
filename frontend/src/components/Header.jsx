@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Link, NavLink, useNavigate } from 'react-router-dom';
 import { ChevronDown, GitCompare, Menu, Phone, Shield, User, X } from 'lucide-react';
 import { useApp } from '../context/AppContext';
-import AutoLuxLogo from './AutoLuxLogo';
+import MUCARDILogo from './MUCARDILogo';
 
 const SEGMENTS = [
   {
@@ -55,8 +55,8 @@ export default function Header() {
       }}
     >
       <div className="container header-inner">
-        <Link to="/" className="brand-logo" aria-label="AutoLux Việt Nam">
-          <AutoLuxLogo variant="dark" />
+        <Link to="/" className="brand-logo" aria-label="MUCARDI Việt Nam">
+          <MUCARDILogo variant="dark" />
         </Link>
 
         <nav className="main-nav" aria-label="Điều hướng chính">
@@ -97,7 +97,7 @@ export default function Header() {
             {introOpen && (
               <div className="nav-dropdown">
                 <Link to="/gioi-thieu" onClick={() => setIntroOpen(false)}>
-                  <strong>Về AutoLux Việt Nam</strong>
+                  <strong>Về MUCARDI Việt Nam</strong>
                   <span>Di sản thương hiệu & cột mốc 2018–2026</span>
                 </Link>
                 <Link to="/cong-nghe" onClick={() => setIntroOpen(false)}>
@@ -105,7 +105,7 @@ export default function Header() {
                   <span>Mô phỏng cảm biến 360° & khóa VIN 48h</span>
                 </Link>
                 <Link to="/dich-vu" onClick={() => setIntroOpen(false)}>
-                  <strong>Dịch vụ & AutoLux Certified</strong>
+                  <strong>Dịch vụ & MUCARDI Certified</strong>
                   <span>Hành trình 5 bước & kiểm định 176 hạng mục</span>
                 </Link>
                 <Link to="/uu-dai" onClick={() => setIntroOpen(false)}>
@@ -239,9 +239,9 @@ export default function Header() {
           <div style={{ display: 'grid', gap: 12 }}>
             {[
               ['/', 'Trang chủ'],
-              ['/gioi-thieu', 'Về AutoLux Việt Nam'],
+              ['/gioi-thieu', 'Về MUCARDI Việt Nam'],
               ['/cong-nghe', 'Công nghệ & An toàn ADAS'],
-              ['/dich-vu', 'Dịch vụ & AutoLux Certified'],
+              ['/dich-vu', 'Dịch vụ & MUCARDI Certified'],
               ['/uu-dai', 'Ưu đãi tháng này'],
               ['/xe', 'Danh mục & Bảng giá xe'],
               ['/studio-3d', 'Studio 3D 360°'],

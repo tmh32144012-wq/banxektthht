@@ -31,7 +31,7 @@ export default function CatalogPage() {
   };
 
   useEffect(() => {
-    document.title = 'Bảng giá & Danh mục xe chính hãng — AutoLux Việt Nam';
+    document.title = 'Bảng giá & Danh mục xe chính hãng — MUCARDI Việt Nam';
     apiFetch('/brands').then((res) => setBrands(res.data)).catch(() => {});
   }, []);
 
@@ -56,7 +56,7 @@ export default function CatalogPage() {
         <div className="section-header" style={{ marginBottom: 24 }}>
           <div>
             <p className="eyebrow">Danh mục sản phẩm & Bảng giá niêm yết 2026</p>
-            <h2>Kho xe chính hãng AutoLux</h2>
+            <h2>Kho xe chính hãng MUCARDI</h2>
           </div>
           <div style={{ display: 'flex', gap: 10, alignItems: 'center' }}>
             <select

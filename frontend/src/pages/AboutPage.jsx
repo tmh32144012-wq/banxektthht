@@ -11,7 +11,7 @@ const MILESTONES = [
   },
   {
     year: '2020',
-    title: 'Mở rộng Phú Mỹ Hưng & Ra mắt AutoLux Certified',
+    title: 'Mở rộng Phú Mỹ Hưng & Ra mắt MUCARDI Certified',
     desc: 'Thiết lập quy trình kiểm định 176 hạng mục cho xe đã qua sử dụng, cam kết bằng văn bản không đâm đụng khung gầm và không thủy kích.'
   },
   {
@@ -21,7 +21,7 @@ const MILESTONES = [
   },
   {
     year: '2026',
-    title: 'Chuyển đổi số toàn diện AutoLux Digital Showroom',
+    title: 'Chuyển đổi số toàn diện MUCARDI Digital Showroom',
     desc: 'Tiên phong khóa giữ chỗ số khung VIN 48 giờ trực tuyến (Pessimistic Locking), dự toán lăn bánh thời gian thực và phòng trưng bày 3D 360°.'
   }
 ];
@@ -45,7 +45,7 @@ export default function AboutPage() {
   const [valuesRef, valuesVisible] = useInView();
 
   useEffect(() => {
-    document.title = 'Về AutoLux Việt Nam — Di sản & Triết lý Showroom';
+    document.title = 'Về MUCARDI Việt Nam — Di sản & Triết lý Showroom';
   }, []);
 
   const currentMilestone = MILESTONES[activeYearIdx];
@@ -57,7 +57,7 @@ export default function AboutPage() {
         <img
           className="hero__img hero-kenburns"
           src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1800&q=85"
-          alt="Showroom AutoLux Việt Nam"
+          alt="Showroom MUCARDI Việt Nam"
         />
         <div className="hero__scrim" />
         <div className="container hero__content" style={{ gridTemplateColumns: '1.4fr 0.6fr' }}>
@@ -65,7 +65,7 @@ export default function AboutPage() {
             <p className="eyebrow eyebrow--light">Trang giới thiệu 01 / 04 · Di sản & Thương hiệu</p>
             <h1>Kiến tạo chuẩn mực minh bạch cho ngành bán lẻ ô tô Việt Nam</h1>
             <p className="hero__desc">
-              Từ triết lý đặt trải nghiệm thực tế và tính minh bạch tài chính làm trung tâm, AutoLux Việt Nam kết nối 5 thương hiệu hàng đầu với công nghệ đặt xe theo số khung VIN thời gian thực.
+              Từ triết lý đặt trải nghiệm thực tế và tính minh bạch tài chính làm trung tâm, MUCARDI Việt Nam kết nối 5 thương hiệu hàng đầu với công nghệ đặt xe theo số khung VIN thời gian thực.
             </p>
             <div className="hero__actions">
               <Link to="/studio-3d" className="btn btn--cta btn--lg">Khám phá Studio 3D 360°</Link>
@@ -104,7 +104,7 @@ export default function AboutPage() {
             <div className={`reveal-curtain ${storyVisible ? 'is-visible' : ''}`} style={{ border: '1px solid var(--border)' }}>
               <img
                 src="/assets/ref/camry-xse.jpg"
-                alt="Không gian trưng bày AutoLux"
+                alt="Không gian trưng bày MUCARDI"
                 style={{ width: '100%', height: 390, objectFit: 'cover' }}
               />
             </div>
@@ -151,7 +151,7 @@ export default function AboutPage() {
         <div className="container">
           <div className="section-header">
             <div>
-              <p className="eyebrow">Cam kết vận hành AutoLux</p>
+              <p className="eyebrow">Cam kết vận hành MUCARDI</p>
               <h2>Ba nguyên tắc không thỏa hiệp</h2>
             </div>
             <Link to="/cong-nghe" className="btn btn--navy">
@@ -174,7 +174,7 @@ export default function AboutPage() {
               {
                 icon: Award,
                 title: 'Chuẩn kiểm định 176 hạng mục',
-                desc: 'Cả xe mới giao xưởng lẫn xe AutoLux Certified đều đi kèm hồ sơ kiểm định kỹ thuật rõ ràng và bảo hành chính hãng dài hạn.'
+                desc: 'Cả xe mới giao xưởng lẫn xe MUCARDI Certified đều đi kèm hồ sơ kiểm định kỹ thuật rõ ràng và bảo hành chính hãng dài hạn.'
               }
             ].map((item, idx) => {
               const Icon = item.icon;
