@@ -1,0 +1,387 @@
+/* ============================================================================
+   AUTOLUX EDITORIAL MOTION SYSTEM
+   Chuyển động kiến trúc sắc nét — không hiệu ứng rập khuôn, tôn trọng reduced-motion
+   ============================================================================ */
+
+.al-logo__emblem {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.al-logo:hover .al-logo__emblem {
+  transform: scale(1.06);
+}
+
+/* Scroll Reveal (staggered editorial slide-up) */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: calc(var(--stagger, 0) * 90ms);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Split-curtain image reveal */
+.reveal-curtain {
+  position: relative;
+  overflow: hidden;
+}
+
+.reveal-curtain::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--navy);
+  transform: scaleX(1);
+  transform-origin: right center;
+  transition: transform 0.85s cubic-bezier(0.77, 0, 0.175, 1);
+  pointer-events: none;
+}
+
+.reveal-curtain.is-visible::after {
+  transform: scaleX(0);
+}
+
+/* Hero subtle Ken Burns motion */
+@keyframes heroZoom {
+  0% {
+    transform: scale(1.06);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.hero-kenburns {
+  animation: heroZoom 10s ease-out forwards;
+}
+
+/* Architectural hairline sweep card */
+.sweep-card {
+  position: relative;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 24px;
+  transition: border-color 0.25s ease, transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.sweep-card::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 3px;
+  background: var(--red);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.sweep-card:hover {
+  border-color: var(--navy);
+  transform: translateY(-3px);
+}
+
+.sweep-card:hover::before,
+.sweep-card.active::before {
+  transform: scaleX(1);
+}
+
+.sweep-card.active {
+  border-color: var(--navy);
+}
+
+/* ADAS Radar Pulse animation */
+@keyframes radarPulse {
+  0% {
+    opacity: 0.78;
+    transform: scale(0.92);
+  }
+  65% {
+    opacity: 0.25;
+    transform: scale(1.06);
+  }
+  100% {
+    opacity: 0.78;
+    transform: scale(0.92);
+  }
+}
+
+.radar-cone {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: radarPulse 2.4s ease-in-out infinite;
+}
+
+/* Inspection progress bar fill */
+.progress-track {
+  width: 100%;
+  height: 6px;
+  background: #E2E8F0;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: var(--navy);
+  transition: width 1s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.progress-fill--red {
+  background: var(--red);
+}
+
+/* Editorial Marquee strip (OffersPage) */
+@keyframes marqueeScroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-wrap {
+  overflow: hidden;
+  border-block: 1px solid var(--border);
+  background: var(--navy);
+  color: #FFFFFF;
+  padding: 12px 0;
+}
+
+.marquee-track {
+  display: flex;
+  gap: 44px;
+  width: max-content;
+  animation: marqueeScroll 28s linear infinite;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+/* Dropdown menu in Header */
+.nav-dropdown-wrap {
+  position: relative;
+  height: 100%;
+  display: inline-flex;
+  align-items: center;
+}
+
+.nav-dropdown {
+  position: absolute;
+  top: 100%;
+  left: -12px;
+  min-width: 260px;
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  padding: 8px;
+  z-index: 60;
+  display: grid;
+  gap: 2px;
+}
+
+.nav-dropdown a {
+  display: block;
+  padding: 10px 12px;
+  border-radius: 2px;
+  transition: background-color 0.15s ease;
+}
+
+.nav-dropdown a:hover {
+  background: #F1F5F9;
+}
+
+.nav-dropdown a strong {
+  display: block;
+  font-size: 13.5px;
+  color: var(--navy);
+}
+
+.nav-dropdown a span {
+  display: block;
+  font-size: 11.5px;
+  color: var(--muted);
+}
+
+/* ============================================================================
+   AUTO-SLIDING 4-PAGE SHOWCASE CAROUSEL
+   ============================================================================ */
+.showcase-viewport {
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--bg);
+}
+
+.showcase-track {
+  display: flex;
+  transition: transform 0.72s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.showcase-slide {
+  flex: 0 0 100%;
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  min-height: 380px;
+}
+
+.showcase-slide__media {
+  position: relative;
+  overflow: hidden;
+  background: var(--navy);
+}
+
+.showcase-slide__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  min-height: 360px;
+}
+
+.showcase-slide__num {
+  position: absolute;
+  left: 16px;
+  top: 16px;
+  background: rgba(15, 27, 41, 0.9);
+  color: #FFFFFF;
+  padding: 5px 10px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.showcase-slide__body {
+  padding: 32px 36px;
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+}
+
+.showcase-slide__body h3 {
+  margin: 0 0 12px;
+  font-size: clamp(22px, 2.2vw, 30px);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--navy);
+}
+
+.showcase-slide__desc {
+  margin: 0 0 22px;
+  font-size: 14.5px;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+.showcase-slide__stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  padding: 14px 0;
+  border-block: 1px solid var(--border);
+  margin-bottom: 22px;
+}
+
+.showcase-slide__stats span {
+  display: block;
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.showcase-slide__stats strong {
+  font-size: 14.5px;
+  color: var(--navy);
+}
+
+.showcase-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.showcase-tab {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  padding: 10px 14px 12px;
+  text-align: left;
+  transition: border-color 0.2s ease;
+}
+
+.showcase-tab.active {
+  border-color: var(--navy);
+  background: #F8FAFC;
+}
+
+.showcase-tab strong {
+  font-size: 13px;
+  color: var(--navy);
+}
+
+.showcase-tab__bar {
+  height: 3px;
+  background: #E2E8F0;
+  margin-bottom: 8px;
+  overflow: hidden;
+}
+
+.showcase-tab__bar span {
+  display: block;
+  height: 100%;
+  background: var(--red);
+  width: 0%;
+}
+
+@keyframes slideBarProgress {
+  from {
+    width: 0%;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+.showcase-tab__bar span.is-running {
+  animation: slideBarProgress 5s linear forwards;
+}
+
+@media (max-width: 900px) {
+  .showcase-slide {
+    grid-template-columns: 1fr;
+  }
+  .showcase-slide__media img {
+    min-height: 220px;
+    max-height: 260px;
+  }
+  .showcase-slide__body {
+    padding: 22px;
+  }
+  .showcase-tabs {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .reveal-curtain::after,
+  .hero-kenburns,
+  .radar-cone,
+  .marquee-track {
+    animation: none !important;
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .reveal-curtain::after {
+    display: none;
+  }
+}
